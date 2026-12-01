@@ -184,6 +184,8 @@ section.tight{padding:clamp(40px,5vw,68px) 0}
 .btn-g:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.5)}
 .arrow{font-size:15px;line-height:1;transition:transform .18s}
 .btn:hover .arrow{transform:translateX(3px)}
+.portfolio-download{gap:14px;max-width:100%;padding:10px 14px 10px 10px}
+.portfolio-download img{display:block;width:clamp(88px,16vw,168px);height:auto;border-radius:2px}
 .tlink{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--navy);
   font-size:13.5px;font-weight:600;border-bottom:1px solid var(--bronze);padding-bottom:2px}
 .tlink:hover{border-color:var(--navy)}
@@ -623,7 +625,11 @@ section.hero{padding:0}
     <h1>A connected portfolio of ideas, capabilities, and operating companies.</h1>
     <p class="lede">Bailiwick Ventures owns and supports a portfolio of operating companies, internally developed ventures, intellectual property, and a small number of highly selective minority positions.</p>
     <div class="btns">
-      <a class="btn btn-s" href="/downloads/bailiwick-ventures-portfolio.pdf" download>Download the Bailiwick Ventures portfolio deck (PDF) <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-s portfolio-download" href="/downloads/bailiwick-ventures-portfolio.pdf" download>
+        <img src="/assets/bailiwick-portfolio-cover.webp" width="640" height="360" alt="">
+        <span>Download the Bailiwick Ventures portfolio deck (PDF)</span>
+        <span aria-hidden="true">↓</span>
+      </a>
     </div>
   </div>
 </div>
