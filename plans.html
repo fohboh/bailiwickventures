@@ -964,6 +964,23 @@ details.more[open]>summary .pm .mn{display:inline}
   </div>
 </section>
 
+<script>
+(() => {
+  const tags = new URLSearchParams(window.location.search);
+  const variant = tags.get('utm_content');
+  if (tags.get('utm_source') !== 'instagram' ||
+      tags.get('utm_medium') !== 'paid_social' ||
+      tags.get('utm_campaign') !== 'vibe_triage_test' ||
+      (variant !== 'stuck' && variant !== 'frustrated')) return;
+
+  const booking = new URL('https://calendly.com/michael-atkinson/90-minute-triage-call');
+  const buttons = document.querySelectorAll('a[href="' + booking.href + '"]');
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+    booking.searchParams.set(key, tags.get(key));
+  }
+  for (const button of buttons) button.href = booking.href;
+})();
+</script>
 </main>
 <footer class="site">
   <div class="shell">

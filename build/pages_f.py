@@ -461,4 +461,21 @@ def plans():
     <p class="fine" style="margin-top:18px;max-width:70ch;margin-left:auto;margin-right:auto">Payment and scheduling happen together. A few questions at booking tell us what we are looking at &mdash; and if they tell us we are not the right fit, we cancel and refund in full within one business day. Companies that need an invoice, ACH or a purchase order should <a class="tlink" href="contact.html">write to us</a> instead.</p>
   </div>
 </section>
+<script>
+(() => {{
+  const tags = new URLSearchParams(window.location.search);
+  const variant = tags.get('utm_content');
+  if (tags.get('utm_source') !== 'instagram' ||
+      tags.get('utm_medium') !== 'paid_social' ||
+      tags.get('utm_campaign') !== 'vibe_triage_test' ||
+      (variant !== 'stuck' && variant !== 'frustrated')) return;
+
+  const booking = new URL('https://calendly.com/michael-atkinson/90-minute-triage-call');
+  const buttons = document.querySelectorAll('a[href="' + booking.href + '"]');
+  for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {{
+    booking.searchParams.set(key, tags.get(key));
+  }}
+  for (const button of buttons) button.href = booking.href;
+}})();
+</script>
 """
