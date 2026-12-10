@@ -159,7 +159,7 @@ def home(portrait):
     <div>
       <p class="eyebrow">Founder and Chief Executive Officer</p>
       <h2 id="h-michael">Michael L. Atkinson</h2>
-      <p class="body" style="margin-top:22px">Michael brings experience across business operations, CFO leadership, investment banking, investing, software and systems architecture, and commercialization. He has owned and operated restaurants, served as CFO of restaurant companies, completed more than 200 transactions and assignments as an investment banker, and founded technology companies including FohBoh.ai.</p>
+      <p class="body" style="margin-top:22px">Michael brings experience across business operations, CFO leadership, investment banking, investing, software and systems architecture, and commercialization. He has owned and operated restaurants, served as CFO of restaurant companies, completed more than 250 transactions and assignments as an investment banker, and founded technology companies including FohBoh.ai.</p>
       <p class="body">Through Bailiwick Ventures, he connects that experience to the work of designing, funding, and developing businesses. He is the author of <i>The Certified Enterprise</i>.</p>
       <div class="btns" style="margin-top:22px">
         <a class="btn btn-s" href="about.html">About Michael and Bailiwick <span class="arrow" aria-hidden="true">→</span></a>
