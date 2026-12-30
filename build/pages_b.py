@@ -68,7 +68,8 @@ CASES = """
 # --- hoisted disclosure blocks (py3.11: no nested same-quote f-strings) ---
 _M1 = more("More on engagement economics", """
       <p>Participation may involve professional fees, fixed project fees, retainers, equity, warrants, direct investment, revenue participation, joint-venture structures, or blended fee-and-equity arrangements.</p>
-      <p>The structure depends on the stage, scope, risk, intellectual-property contribution, and level of involvement. We are most valuable where capital alone is insufficient and integrated strategic, operational, financial, and technical judgment is required.</p>""")
+      <p>The structure depends on the stage, scope, risk, intellectual-property contribution, and level of involvement. We are most valuable where capital alone is insufficient and integrated strategic, operational, financial, and technical judgment is required.</p>
+      <p>Advisory is a scoped professional-services engagement, distinct from venture participation; it does not confer ownership or require an investment.</p>""")
 
 _M2 = more("More on the AI-native studio model", """
         <p>The Studio integrates venture architecture, market research, customer discovery, product strategy, business-model design, UX and interface development, AI-assisted software creation, financial modeling, commercial positioning, governance, and capital planning — evolving in parallel rather than in sequence.</p>
@@ -151,16 +152,17 @@ def investing():
   </div>
 </section>
 
-<section class="on-ink">
+<section class="on-ink" id="how-we-participate">
   <div class="shell">
     <p class="eyebrow">How we participate</p>
-    <h2 style="max-width:24ch;margin-bottom:clamp(26px,3vw,40px)">Five ways we work with a venture.</h2>
+    <h2 style="max-width:24ch;margin-bottom:clamp(26px,3vw,40px)">Six ways we work with founders, enterprises and investors.</h2>
     <div class="grid g3">
       <div><h4 style="margin-bottom:10px">Founder partnership</h4><p class="body" style="font-size:14.6px">For founders with domain expertise, customer insight, or a consequential idea.</p></div>
       <div><h4 style="margin-bottom:10px">Enterprise venture</h4><p class="body" style="font-size:14.6px">For companies creating a new strategic product, platform, or business line.</p></div>
       <div><h4 style="margin-bottom:10px">Investor-sponsored venture</h4><p class="body" style="font-size:14.6px">For investors or family offices developing an opportunity before a larger capital commitment.</p></div>
       <div><h4 style="margin-bottom:10px">Studio-originated venture</h4><p class="body" style="font-size:14.6px">For opportunities identified and developed internally by Bailiwick Ventures.</p></div>
       <div><h4 style="margin-bottom:10px">Venture reconstruction</h4><p class="body" style="font-size:14.6px">For companies with valuable technology but incomplete positioning, economics, or architecture.</p></div>
+      <div><h4 style="margin-bottom:10px">AI Transformation Advisory Services</h4><p class="body" style="font-size:14.6px">For restaurant and hospitality enterprises seeking to identify high-value AI opportunities, establish governance, and turn strategy into measurable operating results.</p><a class="tlink" href="advisory.html">Explore Advisory <span class="arrow" aria-hidden="true">→</span></a></div>
     </div>
     <hr class="rule" style="margin:clamp(34px,4vw,52px) 0 24px">
     {_M1}
