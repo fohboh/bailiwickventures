@@ -625,19 +625,42 @@ section.hero{padding:0}
   </div>
 </div>
 
-<section class="tight bord" id="intro-video" aria-labelledby="intro-video-h">
+
+<section class="tight bord " id="intro-video" aria-labelledby="intro-video-h">
   <div class="shell">
     <p class="eyebrow">Introduction</p>
-    <h2 id="intro-video-h" style="margin-bottom:clamp(24px,3vw,36px)">The Bailiwick Ventures Video</h2>
+    <h2 id="intro-video-h" style="margin-bottom:clamp(20px,3vw,32px)">The Bailiwick Model</h2>
     <div style="border:1px solid var(--line);border-radius:3px;background:var(--navy-deep);overflow:hidden">
-      <video controls preload="metadata" playsinline poster="assets/architecting-the-transferable-venture-poster.jpg" aria-label="Architecting the Transferable Venture Asset" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--navy-deep)">
-        <source src="assets/architecting-the-transferable-venture.mp4" type="video/mp4">
-        <track kind="captions" src="assets/architecting-the-transferable-venture-en.vtt" srclang="en" label="English">
-        <a href="assets/architecting-the-transferable-venture.mp4">Download the Bailiwick Ventures video</a>
+      <video id="bv-about-video" controls preload="none" playsinline poster="assets/bailiwick-about-film-poster.jpg" aria-label="The Bailiwick Model" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--navy-deep)">
+        <source src="assets/bailiwick-about-film.mp4" type="video/mp4">
+        <track kind="captions" src="assets/bailiwick-about-film-en.vtt" srclang="en" label="English">
+        <a href="assets/bailiwick-about-film.mp4">Download the video</a>
       </video>
+    </div>
+    <div style="position:relative;margin:clamp(14px,2vw,22px) 0 0 auto;max-width:820px;padding:clamp(20px,3vw,36px);border:1px solid var(--line);background:var(--warm);box-shadow:0 10px 34px rgba(12,33,56,.08)">
+      <p class="eyebrow" style="display:flex;align-items:center;gap:10px;margin-bottom:12px"><img src="brand/svg/mark-navy.svg" alt="Bailiwick Ventures logo" width="28" height="28" style="display:block;flex:none"> Introduction</p>
+      <p class="body" style="margin-bottom:20px">See how Advisory, Venture Studio and Vibe work together across the five turns of the Bailiwick operating model.</p>
+      <div class="btns" style="margin:0;align-items:center;gap:14px;flex-wrap:wrap">
+        <button type="button" class="btn btn-p" id="bv-about-video-play" aria-controls="bv-about-video" aria-label="Play The Bailiwick Model" hidden style="display:none;cursor:pointer;max-width:100%;white-space:normal"><span aria-hidden="true">▶</span> <span data-play-label>Play Video · 8:30</span></button>
+        <a class="btn btn-s" href="contact.html">Let&rsquo;s start a conversation <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <p class="small" style="margin:14px 0 0"><a class="tlink" href="assets/bailiwick-about-film.mp4" download>Download video <span class="arrow" aria-hidden="true">↓</span></a> &nbsp;·&nbsp; English captions available</p>
+      <p id="bv-about-video-status" class="small" role="status" style="margin:8px 0 0" hidden></p>
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var v=document.getElementById('bv-about-video'), b=document.getElementById('bv-about-video-play'), s=document.getElementById('bv-about-video-status');
+  if(!v||!b||!s)return;
+  var l=b.querySelector('[data-play-label]');
+  b.hidden=false;b.style.display="";
+  function update(){var paused=v.paused||v.ended;l.textContent=paused?'Play Video · 8:30':'Pause Video';b.setAttribute('aria-label',(paused?'Play ':'Pause ')+'The Bailiwick Model');b.firstElementChild.textContent=paused?'▶':'Ⅱ';}
+  b.addEventListener('click',function(){if(!v.paused){v.pause();return;}s.hidden=true;v.play().catch(function(){s.textContent='Unable to play here. Please use the video controls or download the video.';s.hidden=false;});});
+  v.addEventListener('play',update);v.addEventListener('pause',update);v.addEventListener('ended',update);
+})();
+</script>
+
 
 <section class="on-warm">
   <div class="shell split">

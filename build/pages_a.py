@@ -1,6 +1,7 @@
 """Home, About, Advisory."""
 from theme import mark
 from flywheel import build as _flywheel
+from video_cards import film as _film
 
 _FW_JS = """<script>
 (function(){
@@ -159,6 +160,7 @@ def home(portrait):
   </div>
 </section>
 
+{_film("founder")}
 <section class="on-warm bord" aria-labelledby="h-ventures">
   <div class="shell">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,36px)">
@@ -274,19 +276,7 @@ def about(portrait):
   </div>
 </div>
 
-<section class="tight bord" id="intro-video" aria-labelledby="intro-video-h">
-  <div class="shell">
-    <p class="eyebrow">Introduction</p>
-    <h2 id="intro-video-h" style="margin-bottom:clamp(24px,3vw,36px)">The Bailiwick Ventures Video</h2>
-    <div style="border:1px solid var(--line);border-radius:3px;background:var(--navy-deep);overflow:hidden">
-      <video controls preload="metadata" playsinline poster="assets/architecting-the-transferable-venture-poster.jpg" aria-label="Architecting the Transferable Venture Asset" style="display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--navy-deep)">
-        <source src="assets/architecting-the-transferable-venture.mp4" type="video/mp4">
-        <track kind="captions" src="assets/architecting-the-transferable-venture-en.vtt" srclang="en" label="English">
-        <a href="assets/architecting-the-transferable-venture.mp4">Download the Bailiwick Ventures video</a>
-      </video>
-    </div>
-  </div>
-</section>
+{_film("about")}
 
 <section class="on-warm">
   <div class="shell split">
