@@ -21,14 +21,20 @@ CX, CY = 500.0, 336.0
 R = 150.0           # the wheel itself is a true circle
 R_OUT = 208.0       # where the return arc breaks out to
 START = -90.0       # step 01 at the top
-LABEL_R = 216.0     # labels ride just outside the wheel, close to their node
+LABEL_R = 216.0     # labels sit outside the wheel; five-stage positions are explicitly spaced
 
 STEPS = [
-    ("01", "Architect", "The venture is designed"),
-    ("02", "Build", "The design is made real"),
-    ("03", "Operate", "It becomes a company"),
-    ("04", "Redeploy", "People and method return"),
+    ("01", "Advise", "Identify the opportunity"),
+    ("02", "Architect", "Validate the business"),
+    ("03", "Build", "Engineer for production"),
+    ("04", "Operate", "Client or portfolio company"),
+    ("05", "Compound", "Proven methods return"),
 ]
+
+# Upper and lower flank labels use independent anchors, avoiding crossings
+# with the five-node arc while preserving the original 1000 × 672 viewBox.
+LABELS = [(500, 48, "middle"), (710, 222, "start"), (674, 468, "start"),
+          (326, 468, "end"), (290, 222, "end")]
 
 
 def pt(a, r):
@@ -65,31 +71,23 @@ def axle_mark(scale=0.62):
 def build(idp="fw"):
     p = []
 
-    # the wheel: 01 -> 04, a true circle
-    p.append(f'<path d="{sweep(START, START + 270, R, R)}" fill="none" stroke="{MUTED}" '
+    # the wheel: 01 -> 05, a true circle
+    p.append(f'<path class="fw-wheel-arc" pathLength="1" d="{sweep(START, START + 288, R, R)}" fill="none" stroke="{MUTED}" '
              f'stroke-width="1.7" stroke-linecap="round"/>')
 
     # the return: breaks outward and overshoots past 01 — this is the argument
-    p.append(f'<path d="{sweep(START + 270, START + 366, R, R_OUT)}" fill="none" '
+    p.append(f'<path class="fw-return-arc" pathLength="1" d="{sweep(START + 288, START + 366, R, R_OUT)}" fill="none" '
              f'stroke="{BRONZE}" stroke-width="3.2" stroke-linecap="round" '
              f'marker-end="url(#{idp}-a)"/>')
 
     p.append(axle_mark())
 
     for i, (num, title, dek) in enumerate(STEPS):
-        a = START + i * 90
+        a = START + i * (360 / len(STEPS))
         x, y = pt(a, R)
         p.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{10.5 if i == 0 else 8}" fill="{WARM}"/>')
 
-        lx, ly = pt(a, LABEL_R)
-        if i == 0:      # top — text stacks upward from the node
-            anchor, ny = "middle", ly - 86
-        elif i == 1:    # right
-            anchor, ny = "start", ly - 26
-        elif i == 2:    # bottom
-            anchor, ny = "middle", ly + 22
-        else:           # left
-            anchor, ny = "end", ly - 26
+        lx, ny, anchor = LABELS[i]
 
         p.append(f'<text x="{lx:.1f}" y="{ny:.1f}" text-anchor="{anchor}" '
                  f'font-family="Inter,ui-sans-serif,system-ui,sans-serif" font-size="11" '
@@ -105,12 +103,20 @@ def build(idp="fw"):
             f'markerWidth="5" markerHeight="5" orient="auto-start-reverse">'
             f'<path d="M0 0 L10 5 L0 10 Z" fill="{BRONZE}"/></marker></defs>')
 
-    label = ("The Bailiwick flywheel: Bailiwick Venture Studio architects a venture, "
-             "BailiwickVibe builds it, it becomes an operating company, and its people "
-             "and methods return to the Studio — each turn starting further out than the last.")
+    label = ("The Bailiwick five-stage flywheel: Advise identifies the opportunity; "
+             "Architect validates the business; Build engineers for production; Operate "
+             "means the client enterprise or portfolio company operates the solution; "
+             "Compound brings proven methods, lessons and capabilities to the next opportunity.")
 
+    motion = """<style>
+    @media(prefers-reduced-motion:no-preference){
+      .fw-wheel-arc{stroke-dasharray:1;animation:fw-draw .9s ease-out both}
+      .fw-return-arc{stroke-dasharray:1;animation:fw-draw .8s .65s ease-out both}
+      @keyframes fw-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+    }
+    </style>"""
     return (f'<svg class="flywheel" viewBox="0 0 {W:.0f} {H:.0f}" role="img" '
-            f'aria-label="{label}">{defs}{"".join(p)}</svg>')
+            f'aria-label="{label}">{defs}{motion}{"".join(p)}</svg>')
 
 
 if __name__ == "__main__":

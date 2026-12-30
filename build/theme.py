@@ -706,6 +706,7 @@ FOOTER = """<footer class="site">
         <a href="vibe.html">BailiwickVibe</a>
         <a href="production-gate.html">The Production Gate</a>
         <a href="advisory.html">Strategic Advisory</a>
+        <a href="/business-thesis.html#partner-fit">Collaborate with Bailiwick</a>
         <a href="applied-ai.html">Applied AI</a>
         <a href="plans.html">Plans &amp; Pricing</a>
       </div>

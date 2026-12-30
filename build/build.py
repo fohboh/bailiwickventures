@@ -8,6 +8,7 @@ import pages_d as D
 import pages_f as F
 import pages_g as G
 import pages_h as H
+import pages_i as I
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
@@ -38,6 +39,10 @@ PAGES = [
  ("advisory.html", f"Governed Enterprise AI Transformation — {S}",
   "Bailiwick Ventures Advisory helps restaurant and hospitality executives connect responsible AI transformation to measurable financial and operational performance.",
   "advisory.html", A.advisory()),
+
+ ("business-thesis.html", f"Business Thesis — {S}",
+  "Bailiwick Ventures' approach to enterprise transformation, venture creation and independent-practitioner fit.",
+  "business-thesis.html", I.business_thesis()),
 
  ("investing.html", f"Investing — {S}",
   "Bailiwick Ventures invests where architecture can change value: the conditions we look for, the sectors we follow, and the ways we participate.",

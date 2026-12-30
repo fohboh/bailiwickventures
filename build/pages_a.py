@@ -5,13 +5,20 @@ from flywheel import build as _flywheel
 _FW_JS = """<script>
 (function(){
   var m=document.getElementById('fwm'); if(!m) return;
-  var c=m.querySelector('.fw-close');
-  function open(){ m.hidden=false; document.body.style.overflow='hidden'; c.focus(); }
-  function shut(){ m.hidden=true; document.body.style.overflow=''; }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-fw]'),function(b){b.addEventListener('click',open);});
+  var c=m.querySelector('.fw-close'); if(!c) return;
+  var triggers=Array.prototype.slice.call(document.querySelectorAll('[data-fw]'));
+  var opener=null, previousOverflow='';
+  function expanded(v){ triggers.forEach(function(b){b.setAttribute('aria-expanded',String(v));}); }
+  function open(e){ if(!m.hidden) return; opener=e.currentTarget; previousOverflow=document.body.style.overflow; m.hidden=false; document.body.style.overflow='hidden'; expanded(true); c.focus(); }
+  function shut(){ if(m.hidden) return; m.hidden=true; document.body.style.overflow=previousOverflow; expanded(false); if(opener) opener.focus(); opener=null; }
+  triggers.forEach(function(b){b.addEventListener('click',open);});
   c.addEventListener('click',shut);
   m.addEventListener('click',function(e){ if(e.target===m) shut(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!m.hidden) shut(); });
+  document.addEventListener('keydown',function(e){
+    if(m.hidden) return;
+    if(e.key==='Escape'){e.preventDefault();shut();}
+    else if(e.key==='Tab'){e.preventDefault();c.focus();}
+  });
 })();
 </script>"""
 
@@ -115,7 +122,7 @@ def home(portrait):
         <p class="lede" style="margin-top:22px">Executive advisory for restaurant and hospitality enterprises. We connect AI investment to financial and operational performance with trusted intelligence and accountable governance.</p>
         <a class="btn btn-p" href="advisory.html">Explore Bailiwick advisory <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-      <a href="advisory.html" aria-label="Explore Governed Enterprise AI Transformation advisory"><img src="assets/advisory-hero.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Illustrative meeting of business and restaurant professionals in a restaurant setting" style="display:block;aspect-ratio:16/10;object-fit:cover;object-position:82% center;width:100%;border-radius:3px"></a>
+      <a href="advisory.html" aria-label="Explore Governed Enterprise AI Transformation advisory"><img src="assets/advisory-hero.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Illustrative meeting of business and restaurant professionals in a restaurant setting" style="display:block;aspect-ratio:16/10;object-fit:cover;object-position:82% center;width:100%;height:auto;border-radius:3px"></a>
     </div>
   </div>
 </section>
@@ -131,6 +138,24 @@ def home(portrait):
       <p><b>That participation does not grant ownership</b> in Bailiwick Ventures or its operating divisions.</p>
     </div>
     <a class="tlink" href="overview.html">The full venture model: Company &amp; Investor Overview <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+
+<section class="bord on-ink" id="collaborate-with-bailiwick" aria-labelledby="h-partners">
+  <div class="shell split">
+    <div>
+      <p class="eyebrow">Independent expertise &middot; Common purpose</p>
+      <h2 id="h-partners" style="font-size:clamp(36px,4.5vw,58px);max-width:15ch">Collaborate with Bailiwick.</h2>
+    </div>
+    <div>
+      <p class="lede">We believe the future of enterprise transformation belongs to small, multidisciplinary teams of exceptional independent practitioners. Bailiwick is developing a network of people who combine industry expertise, entrepreneurial judgment and AI-enabled execution. Together, we can help enterprises transform and build new businesses with confidence.</p>
+      <div class="btns">
+        <a class="btn btn-light" href="business-thesis.html#partner-fit">Express interest in becoming a Bailiwick Partner <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <p style="margin-top:18px;margin-bottom:10px"><a class="tlink" href="business-thesis.html">Read our Business Thesis <span class="arrow" aria-hidden="true">→</span></a></p>
+      <p class="small" style="margin:0;color:#b9c9d7">An expression of interest, not a promise of work or an established partner program.</p>
+    </div>
   </div>
 </section>
 
@@ -279,6 +304,7 @@ def about(portrait):
         <li><b>Commercial validation before institutional expansion.</b> Customers first, headcount second.</li>
         <li><b>Active ownership rather than passive participation.</b> Judgment is part of the capital.</li>
       </ul>
+      <p style="margin:22px 0 0"><a class="tlink" href="business-thesis.html">Read our Business Thesis <span class="arrow" aria-hidden="true">→</span></a></p>
     </div>
   </div>
 </section>
@@ -338,6 +364,13 @@ def about(portrait):
   </div>
 </section>
 
+<style>
+.phases.p5{{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:1080px){{.phases.p5{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
+@media(max-width:620px){{.phases.p5{{grid-template-columns:1fr}}}}
+.fw-close:focus-visible{{outline:2px solid var(--bronze-lt);outline-offset:4px}}
+.fw-tap:focus-visible{{outline:2px solid var(--bronze-lt);outline-offset:4px}}
+</style>
 <section class="on-ink">
   <div class="shell">
     <p class="eyebrow">How it compounds</p>
@@ -346,57 +379,62 @@ def about(portrait):
         <h2 style="max-width:20ch">Bailiwick is a flywheel, not just a firm.</h2>
       </div>
       <div>
-        <p class="body" style="margin-bottom:14px">Each venture produces the thing the next one needs. The Studio architects, Vibe builds, the venture becomes an operating company &mdash; and the people who shipped it, along with the method that got them there, return to the top of the wheel.</p>
-        <p class="body" style="margin-bottom:0"><b>Every turn lowers the cost and raises the odds of the next one.</b> That is the asset. Not a headcount.</p>
+        <p class="body" style="margin-bottom:14px">Advisory identifies the opportunity and brings governed transformation into focus. The Studio architects and validates where a new venture is the right path; Vibe builds validated solutions for production. They operate within a client enterprise or a portfolio company; proven methods, lessons and capabilities can inform the next opportunity.</p>
+        <p class="body" style="margin-bottom:0"><b>Every turn is an opportunity to strengthen the next one.</b> We compound what earns its place through evidence, not headcount. Each engagement has a distinct scope and need not pass through every stage.</p>
       </div>
     </div>
 
     <div class="fwbox">
-      <button class="fw-trigger" type="button" data-fw aria-label="Expand the flywheel diagram to full screen">
+      <button class="fw-trigger" type="button" data-fw aria-haspopup="dialog" aria-controls="fwm" aria-expanded="false" aria-label="Expand the five-stage flywheel diagram to full screen">
         {_FLYWHEEL}
         <span class="fw-hint">Expand <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true"><path d="M4 1H1v3M7 10h3V7" stroke="#8195A6" stroke-width="1.4" stroke-linecap="round"/><path d="M1 10L10 1" stroke="#8195A6" stroke-width="1.4" stroke-linecap="round" opacity=".55"/></svg></span>
       </button>
-      <button class="fw-tap" type="button" data-fw>View the flywheel <span class="arrow">&rarr;</span></button>
+      <button class="fw-tap" type="button" data-fw aria-haspopup="dialog" aria-controls="fwm" aria-expanded="false">View the flywheel <span class="arrow">&rarr;</span></button>
     </div>
 
-    <div class="fw-modal" id="fwm" hidden>
+    <div class="fw-modal" id="fwm" role="dialog" aria-modal="true" aria-label="Bailiwick five-stage flywheel" hidden>
       <button class="fw-close" type="button" aria-label="Close the flywheel">&times;</button>
       <div class="fw-stage">{_FLYWHEEL_LG}</div>
     </div>
 
     <details class="reveal" style="margin-top:clamp(26px,3.2vw,40px)">
       <summary>
-        <span class="rl">The four turns, in detail</span>
+        <span class="rl">The five turns, in detail</span>
         <span class="rn">What happens at each stage, and who does it</span>
         <span class="chev"><svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1 1.5L6 6.5L11 1.5" stroke="#AEBDCA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </summary>
       <div class="rbody">
-        <div class="phases p4">
+        <div class="phases p5">
           <div class="phase">
             <div class="pn">01</div>
-            <h4>Architect</h4>
-            <p>Bailiwick Venture Studio designs the venture itself &mdash; thesis, operating model, governance, capital plan &mdash; before anything is built.</p>
+            <h4>Advise</h4>
+            <p>Advisory identifies the opportunity, tests AI readiness and guides governed enterprise transformation and accountable decisions.</p>
           </div>
           <div class="phase">
             <div class="pn">02</div>
-            <h4>Build</h4>
-            <p>BailiwickVibe carries the validated design into production: engineering, security, scale, productization, and market entry.</p>
+            <h4>Architect</h4>
+            <p>Bailiwick Venture Studio architects and validates a new venture or business opportunity against a coherent thesis, economics and evidence.</p>
           </div>
           <div class="phase">
             <div class="pn">03</div>
-            <h4>Operate</h4>
-            <p>The venture becomes a company, held or co-founded through Bailiwick, staffed by the people who actually shipped it.</p>
+            <h4>Build</h4>
+            <p>BailiwickVibe engineers validated solutions for production: security, operational readiness, productization and market entry.</p>
           </div>
           <div class="phase">
             <div class="pn">04</div>
-            <h4>Redeploy</h4>
-            <p>Those operators, engineers and hard-won methods return to the Studio &mdash; and the next venture starts further along than the last one did.</p>
+            <h4>Operate</h4>
+            <p>Solutions are operated within the client enterprise or a portfolio company, with the appropriate ownership, decision rights and accountable operating teams.</p>
+          </div>
+          <div class="phase">
+            <div class="pn">05</div>
+            <h4>Compound</h4>
+            <p>Proven methods, lessons and capabilities can inform the next opportunity. Reuse respects client confidentiality, contractual rights and agreed boundaries.</p>
           </div>
         </div>
       </div>
     </details>
 
-    <p class="fine" style="margin-top:clamp(24px,2.8vw,34px);color:#8195A6;max-width:70ch">Michael L. Atkinson is Chief Executive Officer of Bailiwick Ventures and the architect at the center of the wheel. The divisions hold the people; the parent holds the method, the intellectual property, and the ownership.</p>
+    <p class="fine" style="margin-top:clamp(24px,2.8vw,34px);color:#8195A6;max-width:70ch">The three operating divisions have distinct mandates. Client engagements and portfolio investments remain separate; ownership and intellectual property rights are governed by the applicable agreements.</p>
   </div>
 </section>
 
@@ -577,6 +615,20 @@ def advisory():
       <div class="card k-vibe"><div class="swatch"></div><div class="kicker">BailiwickVibe</div><h3>Engineer for production.</h3><p>Turn a defined scope and validated prototype into a product that can be operated.</p><a class="tlink" href="vibe.html">Explore BailiwickVibe <span class="arrow">→</span></a></div>
     </div>
     <p class="small" style="margin:24px 0 0">For separately scoped task-specific AI engineering, see <a class="tlink" href="applied-ai.html">Applied AI &amp; Agent Engineering</a>. See the <a class="tlink" href="portfolio.html">venture portfolio</a> separately.</p>
+  </div>
+</section>
+
+
+<section class="bord" aria-labelledby="adv-partners">
+  <div class="shell split">
+    <div>
+      <p class="eyebrow">Independent practitioners</p>
+      <h2 id="adv-partners">Collaborate with Bailiwick.</h2>
+    </div>
+    <div><p class="body">We are developing a network that brings industry expertise, entrepreneurial judgment and AI-enabled execution together. If that approach resonates with how you think and work, explore our thesis and the questions that guide a potential fit.</p>
+      <a class="tlink" href="business-thesis.html">Read our Business Thesis <span class="arrow" aria-hidden="true">→</span></a>
+      <p style="margin:16px 0 0"><a class="btn btn-s" href="business-thesis.html#partner-fit">Express interest in becoming a Bailiwick Partner <span class="arrow" aria-hidden="true">→</span></a></p>
+    </div>
   </div>
 </section>
 

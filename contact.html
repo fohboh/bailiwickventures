@@ -641,12 +641,16 @@ section.hero{padding:0}
       <p class="small">For an AI readiness assessment, transformation blueprint or fractional Chief AI Officer mandate, select Strategic Advisory. Tell us what your leadership team needs to decide and who owns that decision. An inquiry is not a booking or payment.</p>
       <a class="tlink" href="advisory.html">Explore advisory services <span class="arrow">→</span></a>
       <hr class="rule" style="margin:26px 0">
+      <p class="eyebrow" style="margin-bottom:10px">Independent practitioners</p>
+      <p class="small">If you are exploring the potential Bailiwick Partner network, select Independent practitioner — expression of interest. Tell us your discipline, a brief nonconfidential example of a decision you verified, and an optional public work link. This written inquiry is separate from Studio/Vibe Triage and investor introductions. It does not imply employment, a contract or an offer of work.</p>
+      <a class="tlink" href="business-thesis.html#partner-fit">Read the partner-fit questions <span class="arrow" aria-hidden="true">→</span></a>
+      <hr class="rule" style="margin:26px 0">
       <p class="eyebrow" style="margin-bottom:10px">Building something?</p>
       <p class="small">Studio and BailiwickVibe build engagements are pre-priced, published plans, and every one begins with the paid Triage. This is separate from enterprise AI advisory.</p>
       <a class="tlink" href="plans.html">See plans &amp; pricing <span class="arrow">→</span></a>
       <hr class="rule" style="margin:26px 0">
       <p class="eyebrow" style="margin-bottom:10px">Investors and partners</p>
-      <p class="small">Investment, partnership, co-investment and portfolio conversations are not a service sale — those go straight onto Michael's calendar, no form and no fee.</p>
+      <p class="small">Investment, strategic partnership, co-investment and portfolio conversations are not a service sale — those go straight onto Michael's calendar, no form and no fee. Independent practitioner inquiries use the written form above.</p>
       <a class="tlink" href="https://calendly.com/michael-atkinson" target="_blank" rel="noopener">calendly.com/michael-atkinson <span class="arrow">↗</span></a>
       <hr class="rule" style="margin:26px 0">
       <p class="eyebrow" id="media" style="margin-bottom:10px">Speaking &amp; media</p>
@@ -666,17 +670,18 @@ section.hero{padding:0}
         <div class="f2">
           <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
           <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization"></div>
-          <div class="field"><label for="title">Title</label><input id="title" name="title" type="text" autocomplete="organization-title"></div>
+          <div class="field" id="inquiry-company-field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field" id="inquiry-title-field"><label for="title">Title</label><input id="title" name="title" type="text" autocomplete="organization-title"></div>
         </div>
 
-        <div class="field"><label for="website">Website</label><input id="website" name="website" type="url" placeholder="https://"></div>
+        <div class="field"><label for="website" id="inquiry-website-label">Website</label><input id="website" name="website" type="url" placeholder="https://"></div>
 
         <div class="field">
           <label for="nature">Nature of inquiry</label>
           <select id="nature" name="nature">
             <option value="">Select one</option>
             <option value="Strategic Advisory">Strategic Advisory</option>
+            <option value="Independent practitioner — expression of interest">Independent practitioner — expression of interest</option>
             <option>Investment / Partnership</option>
             <option>Plans &amp; Pricing — book the Triage</option>
             <option>Bailiwick Venture Studio</option>
@@ -687,7 +692,11 @@ section.hero{padding:0}
           </select>
         </div>
 
-        <div class="field">
+        <div class="field" id="inquiry-discipline-field" hidden>
+          <label for="discipline">Your discipline or area of expertise</label>
+          <input id="discipline" name="discipline" type="text" disabled>
+        </div>
+        <div class="field" id="inquiry-stage-field">
           <label for="stage">Approximate company stage</label>
           <select id="stage" name="stage">
             <option value="">Select one</option>
@@ -701,11 +710,11 @@ section.hero{padding:0}
         </div>
 
         <div class="field">
-          <label for="situation">Briefly describe the situation or opportunity</label>
+          <label for="situation" id="inquiry-situation-label">Briefly describe the situation or opportunity</label>
           <textarea id="situation" name="situation"></textarea>
         </div>
 
-        <div class="field">
+        <div class="field" id="inquiry-useful-field">
           <label for="useful">What would make this conversation useful?</label>
           <textarea id="useful" name="useful" style="min-height:96px"></textarea>
         </div>
@@ -716,18 +725,33 @@ section.hero{padding:0}
         </div>
 
         <p class="fine" id="inquiry-safety">Please do not include confidential financial records, credentials, or customer information in an initial inquiry. We can agree a secure way to share information if needed.</p>
+        <noscript><p class="fine">Independent practitioners: select the independent-practitioner option, describe your discipline and a short nonconfidential example in the situation field, and share an optional public work link. Please do not attach any files.</p></noscript>
         <button class="btn btn-p" type="submit" style="font-family:var(--sans);cursor:pointer">Send Inquiry <span class="arrow">→</span></button>
         <p class="fine" style="margin-top:16px">Submissions are delivered to michael@bailiwickventures.com. The first submission after launch triggers a one-time confirmation email from the form handler — click the link in it once and the form is live.</p>
       </form>
       <script>
       (function(){
-        var nature=document.getElementById('nature'), doc=document.getElementById('doc'), field=document.getElementById('inquiry-doc-field'), situation=document.getElementById('situation');
-        if(!nature||!doc||!field||!situation) return;
-        if(new URLSearchParams(window.location.search).get('service')==='advisory') nature.value='Strategic Advisory';
+        var get=function(id){return document.getElementById(id);};
+        var nature=get('nature'), doc=get('doc'), field=get('inquiry-doc-field'), situation=get('situation');
+        var discipline=get('discipline'), disciplineField=get('inquiry-discipline-field'), websiteLabel=get('inquiry-website-label'), situationLabel=get('inquiry-situation-label'), safety=get('inquiry-safety');
+        if(!nature||!doc||!field||!situation||!discipline||!disciplineField||!websiteLabel||!situationLabel||!safety) return;
+        var partnerValue='Independent practitioner — expression of interest';
+        var service=new URLSearchParams(window.location.search).get('service');
+        if(service==='advisory') nature.value='Strategic Advisory';
+        if(service==='partner') nature.value=partnerValue;
+        function toggle(id, hidden){
+          var wrap=get('inquiry-'+id+'-field'), input=get(id);
+          if(wrap&&input){wrap.hidden=hidden;input.disabled=hidden;}
+        }
         function update(){
-          var advisory=nature.value==='Strategic Advisory';
-          field.hidden=advisory; doc.disabled=advisory;
-          situation.placeholder=advisory?'What decision does your team need to make, and who is accountable for it?':'';
+          var advisory=nature.value==='Strategic Advisory', partner=nature.value===partnerValue;
+          field.hidden=advisory||partner; doc.disabled=advisory||partner;
+          ['company','title','stage','useful'].forEach(function(id){toggle(id,partner);});
+          disciplineField.hidden=!partner; discipline.disabled=!partner;
+          websiteLabel.textContent=partner?'Public work link (optional)':'Website';
+          situationLabel.textContent=partner?'A short, nonconfidential example of a decision you verified':'Briefly describe the situation or opportunity';
+          situation.placeholder=partner?'What was the decision, your role, and how did you verify it?':advisory?'What decision does your team need to make, and who is accountable for it?':'';
+          safety.textContent=partner?'An expression of interest is not an offer of employment, paid work, accreditation, license or authorization to represent Bailiwick. Please do not include client names, confidential records, credentials, or personal customer information. No file uploads are needed.':'Please do not include confidential financial records, credentials, or customer information in an initial inquiry. We can agree a secure way to share information if needed.';
         }
         nature.addEventListener('change',update); update();
       })();
@@ -779,6 +803,7 @@ section.hero{padding:0}
         <a href="vibe.html">BailiwickVibe</a>
         <a href="production-gate.html">The Production Gate</a>
         <a href="advisory.html">Strategic Advisory</a>
+        <a href="/business-thesis.html#partner-fit">Collaborate with Bailiwick</a>
         <a href="applied-ai.html">Applied AI</a>
         <a href="plans.html">Plans &amp; Pricing</a>
       </div>
