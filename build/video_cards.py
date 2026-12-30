@@ -15,6 +15,18 @@ def film(kind):
     caption = 'English (draft)' if founder else 'English'
     asset = f'assets/bailiwick-{kind}-film'
     id_ = f'bv-{kind}-video'
+    thesis = '' if founder else '''
+      <aside aria-labelledby="bv-founder-statement-title" style="display:flex;align-items:center;gap:clamp(16px,2.5vw,28px);flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px;margin-top:22px">
+        <a href="downloads/Bailiwick_Where_We_Stand_2027.pdf" download="Bailiwick_Where_We_Stand_2027.pdf" aria-label="Download Where We Stand | 2027 PDF" style="display:block;flex:0 0 auto">
+          <img src="assets/bailiwick-where-we-stand-2027-thumb.webp" alt="Preview of the one-page founder’s statement" width="100" height="129" loading="lazy" decoding="async" style="display:block;width:clamp(76px,12vw,104px);height:auto;border:1px solid var(--line);box-shadow:0 3px 12px rgba(12,33,56,.12)">
+        </a>
+        <div style="flex:1 1 220px;min-width:0">
+          <p class="eyebrow" style="margin:0 0 6px">A Founder’s Statement</p>
+          <h3 id="bv-founder-statement-title" style="font-size:clamp(18px,2vw,24px);margin:0 0 7px">Where We Stand | 2027</h3>
+          <p class="small" style="margin:0 0 10px">AI changes the speed of business. Judgment determines the value.</p>
+          <a class="tlink" href="downloads/Bailiwick_Where_We_Stand_2027.pdf" download="Bailiwick_Where_We_Stand_2027.pdf">Download PDF <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </aside>'''
     return f'''
 <section class="tight bord {'on-warm' if founder else ''}" id="{section}" aria-labelledby="{section}-h">
   <div class="shell">
@@ -35,7 +47,7 @@ def film(kind):
         <a class="btn btn-s" href="contact.html">Let&rsquo;s start a conversation <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <p class="small" style="margin:14px 0 0"><a class="tlink" href="{asset}.mp4" download>Download video <span class="arrow" aria-hidden="true">↓</span></a> &nbsp;·&nbsp; English captions available</p>
-      <p id="{id_}-status" class="small" role="status" style="margin:8px 0 0" hidden></p>
+      <p id="{id_}-status" class="small" role="status" style="margin:8px 0 0" hidden></p>{thesis}
     </div>
   </div>
 </section>
