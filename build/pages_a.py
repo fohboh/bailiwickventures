@@ -179,15 +179,17 @@ def home(portrait):
           <div><dt>M02 &middot; Delivery marketplace fees</dt><dd>Checks marketplace charges against the applicable agreements and transaction evidence.</dd></div>
           <div><dt>M04 &middot; Supply chain and supplier invoices</dt><dd>Checks purchasing, invoice, receiving, payment, and credit evidence.</dd></div>
         </dl>
-        <p class="body" style="margin-top:24px;margin-bottom:0">Each module runs on MGE, the Metrics Governance Engine. MGE is deterministic: the same records and rules always produce the same result, with no AI inference in the check. Countersign extends the same discipline to AI agents, approving or denying an agent&rsquo;s proposed action before it executes.</p>
+        <p class="body" style="margin-top:24px;margin-bottom:0">Each module runs on MGE, the Metrics Governance Engine. MGE is deterministic: the same records and rules always produce the same result, with no AI inference in the check. Cortex is being developed to help restaurant operators make decisions using certified metrics. Countersign is being developed to evaluate proposed AI-agent actions against governing rules before execution.</p>
       </div>
       <aside class="opp" aria-label="FohBoh.ai status and next steps">
         <p class="eyebrow" style="margin-bottom:14px">Product status</p>
         <dl class="status">
           <div><dt>MGE Certified Intelligence</dt><dd>In production</dd></div>
           <div><dt>Sentry</dt><dd>Production-ready</dd></div>
-          <div><dt>Countersign</dt><dd>In development; not yet available</dd></div>
+          <div><dt>Cortex</dt><dd>In development &middot; Targeted Q1 2027</dd></div>
+          <div><dt>Countersign</dt><dd>In development &middot; Targeted Q2 2027</dd></div>
         </dl>
+        <p class="small" style="margin:14px 0 0">Launch targets are subject to readiness.</p>
         <hr class="rule" style="margin:22px 0">
         <a class="btn btn-p" href="portfolio.html#fohboh">View FohBoh.ai in the portfolio <span class="arrow" aria-hidden="true">→</span></a>
         <div class="opp-links"><a class="tlink" href="https://fohboh.ai" target="_blank" rel="noopener">Learn about FohBoh.ai</a></div>

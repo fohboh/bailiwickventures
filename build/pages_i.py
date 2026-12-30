@@ -44,7 +44,7 @@ def business_thesis():
 <section class="bord on-warm" aria-labelledby="thesis-evidence">
   <div class="shell split">
     <div><p class="eyebrow">The portfolio</p><h2 id="thesis-evidence">Evidence, not a list of promises.</h2></div>
-    <div><p class="body">Our owned and supported ventures are at different stages. FohBoh.ai's MGE is in production, Sentry is production-ready, and Countersign is in development. QuikFix remains a prototype in development. These descriptions do not establish live customer outcomes or returns.</p><a class="tlink" href="portfolio.html">See our portfolio and the stage of each venture <span class="arrow" aria-hidden="true">→</span></a></div>
+    <div><p class="body">Our owned and supported ventures are at different stages. FohBoh.ai's MGE is in production. Sentry is production-ready. Cortex is in development (targeted Q1 2027); Countersign is in development (targeted Q2 2027). Launch targets are subject to readiness. QuikFix remains a prototype in development. These descriptions do not establish live customer outcomes or returns.</p><a class="tlink" href="portfolio.html">See our portfolio and the stage of each venture <span class="arrow" aria-hidden="true">→</span></a></div>
   </div>
 </section>
 <section class="bord on-warm" id="partner-fit" aria-labelledby="partner-fit-title" style="scroll-margin-top:100px">

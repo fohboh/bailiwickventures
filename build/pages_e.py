@@ -113,7 +113,7 @@ def applied_ai():
         <h2 style="max-width:19ch">We did not learn this on client budgets.</h2>
       </div>
       <div>
-        <p class="body" style="margin-bottom:14px">Everything on this page was built and hardened inside our own portfolio before it was ever offered as an engagement. That is the qualification we would want to see, so it is the one we lead with.</p>
+        <p class="body" style="margin-bottom:14px">These examples were developed in our own portfolio. We distinguish production-ready products from development work; an example of our engineering approach is not a claim of live availability.</p>
         <p class="body" style="margin-bottom:0">The consistent lesson across all of it: the agents that work are the narrow ones. <a class="tlink" href="we-dont-build-one-big-agent.html">Why task-specific beats one-size-fits-all <span class="arrow">&rarr;</span></a></p>
       </div>
     </div>
@@ -126,7 +126,8 @@ def applied_ai():
       <div class="card">
         <div class="kicker">FohBoh Cortex&trade;</div>
         <h3 style="font-size:19px">A deliberately constrained assistant</h3>
-        <p style="margin-bottom:0">Voice and text answers for operators, permitted to reason only over metrics the trust layer has already certified. It reconciles nothing. Narrowing the job that far is what makes the answers defensible.</p>
+        <p>Voice and text decision support for operators, designed to reason only over metrics that the trust layer has already certified. It is not a reconciliation engine.</p>
+        <p class="fine" style="margin-bottom:0">In development &middot; Targeted Q1 2027. Launch subject to readiness.</p>
       </div>
       <div class="card">
         <div class="kicker">MGE&trade;</div>
@@ -134,7 +135,7 @@ def applied_ai():
         <p style="margin-bottom:0">A deterministic certification pipeline &mdash; no machine learning anywhere in it &mdash; running 198 governance rules and eleven trust gates, with cryptographic sealing and evidence retained end to end.</p>
       </div>
     </div>
-    <p class="fine" style="margin-top:clamp(20px,2.4vw,28px);margin-bottom:0">FohBoh.ai and BailiwickQuikFix are Bailiwick portfolio companies. Figures describe those products as built and are stated here to show the shape of the work, not as a benchmark for any client engagement.</p>
+    <p class="fine" style="margin-top:clamp(20px,2.4vw,28px);margin-bottom:0">FohBoh.ai and BailiwickQuikFix are Bailiwick portfolio companies. Figures describe product design and engineering work, not a claim of production availability or a benchmark for any client engagement.</p>
   </div>
 </section>
 

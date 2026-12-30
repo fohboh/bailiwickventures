@@ -28,7 +28,7 @@ BOOK_3D = datauri_webp("assets/book-3d.webp")
 S = "Bailiwick Ventures, Inc."
 
 PAGES = [
- ("index.html", f"{S} — Architecture. Execution. Capital.",
+ ("index.html", f"{S} — AI Advisory · Architecture · Execution",
   "A privately held investment and operating company led by Michael L. Atkinson. We commit capital and operating experience to developing ventures, building businesses, and working with aligned investors and strategic partners.",
   "index.html", A.home(PORTRAIT_LG)),
 

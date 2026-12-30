@@ -38,7 +38,7 @@ def overview():
         {_DOC}
         <div class="kicker">Portfolio company</div>
         <h2 class="dl-h">FohBoh.ai</h2>
-        <p>Certified intelligence infrastructure, with restaurant operations as its first configured sector. MGE is in production. Sentry is production-ready.</p>
+        <p>Certified intelligence infrastructure, with restaurant operations as its first configured sector. MGE is in production. Sentry is production-ready. Cortex is in development (targeted Q1 2027); Countersign is in development (targeted Q2 2027). Launch targets are subject to readiness.</p>
         <a class="btn btn-p" href="portfolio.html#fohboh">View FohBoh.ai in the portfolio <span class="arrow" aria-hidden="true">→</span></a>
       </article>
     </div>

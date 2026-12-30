@@ -31,7 +31,7 @@ CASES = """
         <h3>FohBoh.ai</h3>
         <p><b>The problem.</b> A restaurant group runs point-of-sale, inventory, labor, payroll and accounting on separate systems, each producing its own version of &ldquo;sales&rdquo; and &ldquo;cost.&rdquo; Nobody can say which number is authoritative &mdash; and AI trained on those numbers inherits the contradiction.</p>
         <p><b>What was architected.</b> The Metrics Governance Engine: a deterministic certification layer that sits between operational systems and every system of record. Data is sealed on arrival, normalized, reconciled across authoritative sources, scored against trust gates, and issued as a certified operational fact rather than a raw number.</p>
-        <p><b>What changed.</b> Certification happens <i>before</i> data reaches the system of record, so neither the source system nor the destination can influence the outcome. Sentry and Cortex are the first applications built on that foundation &mdash; proof that the engine works, not the reason it exists.</p>
+        <p><b>What changed.</b> Certification happens <i>before</i> data reaches the system of record, so neither the source system nor the destination can influence the outcome. Sentry is production-ready; Cortex is in development, targeted for Q1 2027. These applications are built on MGE &mdash; the engine is the core asset.</p>
         <dl class="meta">
           <div><dt>Role</dt><dd>Founded and architected</dd></div>
           <div><dt>Sector</dt><dd>Restaurant infrastructure</dd></div>
@@ -184,7 +184,7 @@ def investing():
       </div>
       <div class="opp" id="investment-perspective">
         <p class="eyebrow">Portfolio company &middot; FohBoh.ai</p>
-        <p class="body">FohBoh.ai checks business data against evidence and governing rules. MGE is in production. Sentry is production-ready.</p>
+        <p class="body">FohBoh.ai checks business data against evidence and governing rules. MGE is in production. Sentry is production-ready. Cortex is in development (targeted Q1 2027); Countersign is in development (targeted Q2 2027). Launch targets are subject to readiness.</p>
         <a class="btn btn-p" href="portfolio.html#fohboh">View FohBoh.ai in the portfolio <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -287,7 +287,7 @@ def portfolio():
           <div><dt>Origin</dt><dd>Bailiwick Venture Studio</dd></div>
           <div><dt>Relationship</dt><dd>Operating company / strategic holding</dd></div>
         </dl>
-        <p class="fine" style="margin:14px 0 0">Product status: MGE is in production. Sentry is production-ready.</p>
+        <p class="fine" style="margin:14px 0 0">Product status: MGE is in production. Sentry is production-ready. Cortex is in development (targeted Q1 2027); Countersign is in development (targeted Q2 2027). Launch targets are subject to readiness.</p>
       </div>
       <div class="card" id="kokomo" style="border-left:2px solid var(--bronze)">
         <div class="kicker">Operating company</div>

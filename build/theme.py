@@ -655,7 +655,7 @@ def nav(active):
   <div class="nav-in">
     <a class="brand" href="index.html" aria-label="Bailiwick Ventures, Inc. home">
       {mark(32)}
-      <span><span class="bn">Bailiwick&nbsp;Ventures</span><span class="bs">Architecture · Execution · Capital</span></span>
+      <span><span class="bn">Bailiwick&nbsp;Ventures</span><span class="bs">AI Advisory · Architecture · Execution</span></span>
     </a>
     <nav aria-label="Primary"><ul class="menu">{items}</ul></nav>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button>

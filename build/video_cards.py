@@ -11,7 +11,7 @@ def film(kind):
         if founder else
         'See how Advisory, Venture Studio and Vibe work together across the five turns of the Bailiwick operating model.'
     )
-    duration = '1:09' if founder else '8:30'
+    duration = '1:11' if founder else '8:30'
     caption = 'English (draft)' if founder else 'English'
     asset = f'assets/bailiwick-{kind}-film'
     id_ = f'bv-{kind}-video'
