@@ -133,7 +133,7 @@ p{margin:0 0 18px}
 .burger span{display:block;width:17px;height:1.5px;background:var(--navy);position:relative}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:1.5px;background:var(--navy)}
 .burger span::before{top:-5.5px}.burger span::after{top:5.5px}
-@media (max-width:760px){
+@media (max-width:860px){
   .menu,.nav-cta{display:none}
   .burger{display:flex}
   .nav-in{height:66px}
@@ -613,13 +613,12 @@ if(bg){bg.addEventListener('click',function(){
 });}
 """
 
-# Oct 2026: the primary nav is four direct links — About, Portfolio, Investing,
-# Contact. The site now supports introductions with investors, fellow
-# principals, wealth managers and partners, so Investing returns to the top
-# level. Advisory, Plans & Pricing, the divisions and the writing keep their
-# pages and URLs and are reached from the footer and from interior pages.
+# Primary navigation retains investment and portfolio paths and adds the
+# Advisory division as a first-class route. Other divisions and content are
+# reachable from the homepage, footer and interior pages.
 NAV = [
     ("about.html", "About"),
+    ("advisory.html", "Advisory"),
     ("portfolio.html", "Portfolio"),
     ("investing.html", "Investing"),
 ]

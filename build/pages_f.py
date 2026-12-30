@@ -80,6 +80,7 @@ def plans():
     <p class="eyebrow">Plans &amp; pricing &middot; Studio and BailiwickVibe</p>
     <h1 style="max-width:16ch">Three ways to start. All of them priced.</h1>
     <p class="lede">Most firms make you sit through discovery before they will tell you what anything costs. We publish the number. You arrive knowing what you are buying, and we arrive knowing you are serious.</p>
+    <p class="small">These plans are for Studio or BailiwickVibe venture and build work. For enterprise AI strategy, readiness or fractional CAIO advisory, see <a class="tlink" href="advisory.html">Bailiwick Ventures Advisory</a>.</p>
     <div class="btns">
       <a class="btn btn-p" href="{TRIAGE_URL}" target="_blank" rel="noopener">Schedule the Triage &mdash; {TRIAGE} <span class="arrow">&#8599;</span></a>
       <a class="btn btn-s" href="#plans">Compare the Three Plans <span class="arrow">&rarr;</span></a>
@@ -136,7 +137,7 @@ def plans():
       <p class="sub">Below that number there is no version of this work that is honest about what it can deliver, so we do not sell one. If your budget is under the floor, take the Triage anyway and use the memo yourself &mdash; that is a legitimate outcome and we will write it that way.</p>
       <div class="exc">
         <div class="lbl">And no free diagnostics</div>
-        <p>Scoping calls, prototype reviews, architecture opinions and &ldquo;can I pick your brain&rdquo; all resolve to the same place: <b>the Triage</b>. One fee, one memo, credited if you proceed.</p>
+        <p>For Studio and BailiwickVibe build plans, scoping calls, prototype reviews, architecture opinions and &ldquo;can I pick your brain&rdquo; all resolve to the same place: <b>the Triage</b>. One fee, one memo, credited if you proceed.</p>
       </div>
     </div>
 
@@ -317,7 +318,7 @@ def plans():
         <li><b>You want the decision validated.</b> If it has already been made and the assignment is agreement, we are the wrong purchase. We will say what we find.</li>
         <li><b>Your plan budget is under {FLOOR}.</b> Take the Triage, keep the memo, and go build. That is a real answer, not a brush-off.</li>
         <li><b>You are in a regulated category without counsel.</b> Payments, health, alcohol, lending, childcare: engage a lawyer before you engage us, not after.</li>
-        <li><b>You need someone in the org chart.</b> We are not fractional executives, not interim staff, and not recruiters. If the gap is a person rather than a scope, hire the person &mdash; ideally someone you have already worked with.</li>
+        <li><b>You need someone in the org chart.</b> These Studio and BailiwickVibe plans do not include fractional executives, interim staffing or recruitment. For a separately scoped fractional Chief AI Officer mandate, see <a class="tlink" href="advisory.html">Bailiwick Ventures Advisory</a>.</li>
         <li><b>You need it in three weeks.</b> Blueprint is four, Buildout is ten at the fastest, and compressing either produces the thing you were trying to escape.</li>
       </ol>
       <p class="fine" style="margin-top:22px">We schedule against real capacity rather than selling past it. If the right start date is some weeks out, the Triage says so and your plan is scheduled with a date &mdash; we do not take work we cannot staff.</p>
@@ -369,7 +370,7 @@ def plans():
         ("How do I know we will get real attention and not be handed off?",
          "<p>Because the scope, the deliverables and the acceptance conditions are named in writing before anyone starts, and because Michael is in the architecture and the relationship throughout rather than only at the kickoff. We also schedule against real capacity instead of selling past it &mdash; if the right start date is weeks out, the Triage tells you that rather than promising Monday.</p>"),
         ("Are you a fractional CTO, CFO, or interim executive?",
-         "<p>No. We are not fractional staff and we do not take operating roles or titles inside your company. An engagement is a defined scope with named deliverables and an end date; Plan&nbsp;C adds a board observer or advisor seat, which is a seat, not a job. If what you need is someone in the org chart, you need to hire that person, and we will say so.</p>"),
+         "<p>Not as part of these Studio or BailiwickVibe plans. A plan is a defined scope with named deliverables and an end date; Plan&nbsp;C adds a board observer or advisor seat, which is a seat, not a job. Fractional Chief AI Officer mandates are offered separately through <a class=\"tlink\" href=\"advisory.html\">Bailiwick Ventures Advisory</a>.</p>"),
         ("What happens if you disappear?",
          "<p>Every plan ships an engineering handoff written so another competent team can continue without us. It is a named deliverable with an acceptance condition, not a courtesy. Key-person risk is a thing we remove, not a thing we sell.</p>"),
       ])}
@@ -435,7 +436,7 @@ def plans():
         ("What actually causes overruns?",
          "<p>In order: slow client decisions, missing access to data or systems, and changes to the foundation rather than the surface. Technical surprises are a distant fourth, because the Triage and the diagnostic are built to find them early.</p>"),
         ("What do you not do at any price?",
-         "<p>Staff augmentation, hourly work, fixed-bid responses to RFPs, taking over management of an existing engineering team, recruiting or placing staff, fractional or interim executive roles, and building anything we would have to be dishonest to sell. Also: engagements that skip the Triage, and free work of any description.</p>"),
+         "<p>Staff augmentation, hourly work, fixed-bid responses to RFPs, taking over management of an existing engineering team, recruiting or placing staff, fractional or interim executive roles within these build plans, and building anything we would have to be dishonest to sell. Also: Studio/Vibe engagements that skip the Triage, and free build work of any description.</p>"),
       ])}
 
     </div>
@@ -443,7 +444,7 @@ def plans():
     <div class="legal">
       <h4>Notes on this page</h4>
       <p>Prices shown are for engagements contracted with Bailiwick Ventures,&nbsp;Inc. and are quoted in US dollars, exclusive of applicable taxes and of third-party pass-through costs. Blueprint and Buildout are fixed-price for the scope named in the engagement schedule; Plan&nbsp;C pricing begins at the figure shown and is set by scope. Published pricing may change for future engagements and never changes retroactively for a signed one.</p>
-      <p>Nothing on this page is an offer of securities, investment advice, legal advice, or tax advice. Bailiwick Ventures,&nbsp;Inc. is not a registered broker-dealer or investment adviser, does not place securities, and accepts no transaction-based compensation in connection with any financing. Cash fees under every plan are fixed fees for services rendered and are not contingent on, reduced by, or measured against the outcome of any financing. Equity compensation under Plan&nbsp;C is consideration for services, negotiated and fixed in writing before the engagement begins, vesting on a time schedule, and documented in the engagement agreement; it carries no acceleration or adjustment tied to a financing or other transaction. Bailiwick Ventures does not recruit, place, or supply personnel, and does not accept operating or interim executive roles in client companies. Founders should engage their own counsel on entity, securities, and tax matters.</p>
+      <p>Nothing on this page is an offer of securities, investment advice, legal advice, or tax advice. Bailiwick Ventures,&nbsp;Inc. is not a registered broker-dealer or investment adviser, does not place securities, and accepts no transaction-based compensation in connection with any financing. Cash fees under every plan are fixed fees for services rendered and are not contingent on, reduced by, or measured against the outcome of any financing. Equity compensation under Plan&nbsp;C is consideration for services, negotiated and fixed in writing before the engagement begins, vesting on a time schedule, and documented in the engagement agreement; it carries no acceleration or adjustment tied to a financing or other transaction. Bailiwick Ventures does not recruit, place, or supply personnel. These Studio and BailiwickVibe plans do not include operating or interim executive roles in client companies. Founders should engage their own counsel on entity, securities, and tax matters.</p>
       <p>Bailiwick Ventures,&nbsp;Inc. holds an interest in FohBoh.ai. Where FohBoh technology is proposed as part of a client solution, that relationship is disclosed in advance and the technology is licensed and priced separately by FohBoh.ai. It is never a condition of engagement.</p>
     </div>
   </div>

@@ -31,11 +31,11 @@ PAGES = [
   "index.html", A.home(PORTRAIT_LG)),
 
  ("about.html", f"About — {S}",
-  "Bailiwick Ventures is a long-term platform for venture creation and ownership: one parent company, two operating divisions, and clear boundaries between investment, advisory, venture creation, and product engineering.",
+  "Bailiwick Ventures is a long-term platform for venture creation and ownership: one parent company, three operating divisions, and clear boundaries between investment, advisory, venture creation, and product engineering.",
   "about.html", A.about(PORTRAIT_LG)),
 
- ("advisory.html", f"Strategic Advisory — {S}",
-  "Michael L. Atkinson advises executives, founders, investors, and private equity firms when the problem crosses traditional functional boundaries.",
+ ("advisory.html", f"Governed Enterprise AI Transformation — {S}",
+  "Bailiwick Ventures Advisory helps restaurant and hospitality executives connect responsible AI transformation to measurable financial and operational performance.",
   "advisory.html", A.advisory()),
 
  ("investing.html", f"Investing — {S}",

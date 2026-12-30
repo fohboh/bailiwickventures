@@ -104,6 +104,22 @@ def home(portrait):
   </div>
 </section>
 
+
+<section class="bord on-warm" aria-labelledby="h-advisory">
+  <div class="shell">
+    <p class="eyebrow">Bailiwick Ventures | Advisory</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:clamp(25px,4vw,62px);align-items:center">
+      <div>
+        <p class="small" style="color:var(--steel);font-weight:600;margin:0 0 10px">Governed Enterprise AI Transformation</p>
+        <h2 id="h-advisory" style="font-size:clamp(34px,4vw,51px);max-width:16ch">Make AI an operating advantage.</h2>
+        <p class="lede" style="margin-top:22px">Executive advisory for restaurant and hospitality enterprises. We connect AI investment to financial and operational performance with trusted intelligence and accountable governance.</p>
+        <a class="btn btn-p" href="advisory.html">Explore Bailiwick advisory <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <a href="advisory.html" aria-label="Explore Governed Enterprise AI Transformation advisory"><img src="assets/advisory-hero.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Illustrative meeting of business and restaurant professionals in a restaurant setting" style="display:block;aspect-ratio:16/10;object-fit:cover;object-position:82% center;width:100%;border-radius:3px"></a>
+    </div>
+  </div>
+</section>
+
 <section class="bord" aria-labelledby="h-build">
   <div class="shell">
     <p class="eyebrow">How we build</p>
@@ -183,71 +199,40 @@ def home(portrait):
 
 
 ORG_SVG = """
-<svg class="org" viewBox="0 0 1000 470" role="img" aria-label="Bailiwick organizational structure: Michael L. Atkinson, Founder and CEO, above Bailiwick Ventures, Inc., the parent investment and operating company, which contains the operating divisions Bailiwick Venture Studio and BailiwickVibe and the studio-born portfolio asset FohBoh.ai. MichaelAtkinson.me and Michael L. Atkinson Advisory sit alongside.">
-  <defs>
-    <style>
-      .bx{fill:#FFFDF9;stroke:#12304F;stroke-width:1.4}
-      .bx-d{fill:#FFFDF9;stroke:#B9C6D2;stroke-width:1.2;stroke-dasharray:5 4}
-      .bx-p{fill:#12304F;stroke:#12304F;stroke-width:1.4}
-      .t1{font:600 15px var(--sans);fill:#14181D}
-      .t1w{font:600 15px var(--sans);fill:#FFFDF9}
-      .t2{font:500 11.5px var(--sans);fill:#6B8AA6}
-      .t2w{font:500 11.5px var(--sans);fill:#9FB4C6}
-      .t3{font:400 11px var(--sans);fill:#4A5560}
-      .ln{stroke:#12304F;stroke-width:1.2;fill:none}
-      .ln-d{stroke:#B9C6D2;stroke-width:1.2;fill:none;stroke-dasharray:5 4}
-    </style>
-  </defs>
-
-  <rect class="bx-p" x="360" y="10" width="280" height="56" rx="3"/>
-  <text class="t1w" x="500" y="34" text-anchor="middle">Michael L. Atkinson</text>
-  <text class="t2w" x="500" y="52" text-anchor="middle">Founder &amp; Chief Executive Officer</text>
-
-  <path class="ln-d" d="M360 38 H150 V112"/>
-  <path class="ln-d" d="M640 38 H850 V112"/>
-  <path class="ln" d="M500 66 V112"/>
-
-  <rect class="bx-d" x="20" y="112" width="260" height="54" rx="3"/>
-  <text class="t1" x="150" y="136" text-anchor="middle">MichaelAtkinson.me</text>
-  <text class="t2" x="150" y="153" text-anchor="middle">Executive authority platform</text>
-
-  <rect class="bx-d" x="720" y="112" width="260" height="54" rx="3"/>
-  <text class="t1" x="850" y="136" text-anchor="middle">Atkinson Advisory</text>
-  <text class="t2" x="850" y="153" text-anchor="middle">Professional services, PE / ResTech / CPG</text>
-
-  <rect class="bx" x="330" y="112" width="340" height="60" rx="3"/>
-  <text class="t1" x="500" y="138" text-anchor="middle" style="font-size:17px">Bailiwick Ventures, Inc.</text>
-  <text class="t2" x="500" y="157" text-anchor="middle">Parent investment &amp; operating company</text>
-
-  <path class="ln" d="M500 172 V214 M170 214 H830 M170 214 V262 M500 214 V262 M830 214 V262"/>
-
-  <rect class="bx" x="30" y="262" width="280" height="126" rx="3"/>
-  <rect x="30" y="262" width="280" height="3" fill="#1F5FD0"/>
-  <text class="t1" x="170" y="294" text-anchor="middle" style="font-size:16px">Bailiwick Venture Studio</text>
-  <text class="t2" x="170" y="313" text-anchor="middle">Wholly owned operating division</text>
-  <line x1="70" y1="330" x2="270" y2="330" stroke="#E0D8CB"/>
-  <text class="t3" x="170" y="352" text-anchor="middle">Venture architecture,</text>
-  <text class="t3" x="170" y="369" text-anchor="middle">POC / MVP development</text>
-
-  <rect class="bx" x="360" y="262" width="280" height="126" rx="3"/>
-  <rect x="360" y="262" width="280" height="3" fill="#E2551F"/>
-  <text class="t1" x="500" y="294" text-anchor="middle" style="font-size:16px">BailiwickVibe</text>
-  <text class="t2" x="500" y="313" text-anchor="middle">Wholly owned operating division</text>
-  <line x1="400" y1="330" x2="600" y2="330" stroke="#E0D8CB"/>
-  <text class="t3" x="500" y="352" text-anchor="middle">Production engineering,</text>
-  <text class="t3" x="500" y="369" text-anchor="middle">productization &amp; go-to-market</text>
-
-  <rect class="bx" x="690" y="262" width="280" height="126" rx="3"/>
-  <rect x="690" y="262" width="280" height="3" fill="#A8763E"/>
-  <text class="t1" x="830" y="294" text-anchor="middle" style="font-size:16px">FohBoh.ai</text>
-  <text class="t2" x="830" y="313" text-anchor="middle">Studio-born portfolio asset</text>
-  <line x1="730" y1="330" x2="930" y2="330" stroke="#E0D8CB"/>
-  <text class="t3" x="830" y="352" text-anchor="middle">Commercial implementation of</text>
-  <text class="t3" x="830" y="369" text-anchor="middle">certified intelligence</text>
-
-  <line x1="20" y1="418" x2="980" y2="418" stroke="#E0D8CB"/>
-  <text class="t3" x="500" y="442" text-anchor="middle" style="font-style:italic">Bailiwick Venture Studio moves ventures from idea to usable proof of concept.</text>
-  <text class="t3" x="500" y="460" text-anchor="middle" style="font-style:italic">BailiwickVibe takes validated products from MVP to production and market entry.</text>
+<svg class="org" viewBox="0 0 1000 415" role="img" aria-label="Bailiwick organizational structure: Michael L. Atkinson, Founder and CEO; Bailiwick Ventures, Inc. parent, with Advisory, Venture Studio, and BailiwickVibe as operating divisions and FohBoh.ai as a separate studio-born portfolio asset. MichaelAtkinson.me is a personal authority platform.">
+  <defs><style>
+    .orgbox{fill:#FFFDF9;stroke:#12304F;stroke-width:1.5}
+    .orgline{stroke:#12304F;stroke-width:1.3;fill:none}
+    .orgdash{stroke:#6B8AA6;stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+    .orgtitle{font:600 16px var(--sans);fill:#14181D}
+    .orgsub{font:500 12px var(--sans);fill:#4A5560}
+  </style></defs>
+  <rect x="360" y="9" width="280" height="56" rx="3" fill="#12304F"/>
+  <text x="500" y="32" text-anchor="middle" font-size="16" font-weight="600" fill="#FFFDF9">Michael L. Atkinson</text>
+  <text x="500" y="50" text-anchor="middle" font-size="12" fill="#D9E1E9">Founder &amp; CEO</text>
+  <path class="orgdash" d="M360 37 H147 V105"/>
+  <path class="orgline" d="M500 65 V105"/>
+  <rect x="15" y="105" width="264" height="60" rx="3" fill="#FFFDF9" stroke="#6B8AA6" stroke-dasharray="5 4"/>
+  <text class="orgtitle" x="147" y="129" text-anchor="middle">MichaelAtkinson.me</text>
+  <text class="orgsub" x="147" y="148" text-anchor="middle">Executive authority platform</text>
+  <rect class="orgbox" x="330" y="105" width="340" height="65" rx="3"/>
+  <text class="orgtitle" x="500" y="132" text-anchor="middle">Bailiwick Ventures, Inc.</text>
+  <text class="orgsub" x="500" y="151" text-anchor="middle">Parent investment &amp; operating company</text>
+  <path class="orgline" d="M500 170 V215 M130 215 H630 M130 215 V248 M380 215 V248 M630 215 V248"/>
+  <path class="orgdash" d="M670 138 H880 V248"/>
+  <rect class="orgbox" x="15" y="248" width="230" height="123" rx="3"/><rect x="15" y="248" width="230" height="4" fill="#12304F"/>
+  <text class="orgtitle" x="130" y="279" text-anchor="middle">Advisory</text><text class="orgsub" x="130" y="298" text-anchor="middle">Operating division</text>
+  <text class="orgsub" x="130" y="329" text-anchor="middle">Governed enterprise AI</text><text class="orgsub" x="130" y="347" text-anchor="middle">transformation</text>
+  <rect class="orgbox" x="265" y="248" width="230" height="123" rx="3"/><rect x="265" y="248" width="230" height="4" fill="#1F5FD0"/>
+  <text class="orgtitle" x="380" y="279" text-anchor="middle">Venture Studio</text><text class="orgsub" x="380" y="298" text-anchor="middle">Operating division</text>
+  <text class="orgsub" x="380" y="329" text-anchor="middle">Venture architecture</text><text class="orgsub" x="380" y="347" text-anchor="middle">and validation</text>
+  <rect class="orgbox" x="515" y="248" width="230" height="123" rx="3"/><rect x="515" y="248" width="230" height="4" fill="#E2551F"/>
+  <text class="orgtitle" x="630" y="279" text-anchor="middle">BailiwickVibe</text><text class="orgsub" x="630" y="298" text-anchor="middle">Operating division</text>
+  <text class="orgsub" x="630" y="329" text-anchor="middle">Production engineering</text><text class="orgsub" x="630" y="347" text-anchor="middle">and market entry</text>
+  <rect x="765" y="248" width="230" height="123" rx="3" fill="#FFFDF9" stroke="#A8763E" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="765" y="248" width="230" height="4" fill="#A8763E"/>
+  <text class="orgtitle" x="880" y="279" text-anchor="middle">FohBoh.ai</text><text class="orgsub" x="880" y="298" text-anchor="middle">Studio-born portfolio asset</text>
+  <text class="orgsub" x="880" y="329" text-anchor="middle">Certified intelligence</text><text class="orgsub" x="880" y="347" text-anchor="middle">infrastructure</text>
+  <text class="orgsub" x="500" y="403" text-anchor="middle" font-style="italic">Operating divisions and portfolio assets are distinct.</text>
 </svg>
 """
 
@@ -301,8 +286,8 @@ def about(portrait):
 <section class="bord">
   <div class="shell">
     <p class="eyebrow">The structure</p>
-    <h2 style="max-width:26ch">One parent company. Two operating divisions. Clear boundaries.</h2>
-    <p class="body" style="margin-top:20px;margin-bottom:clamp(32px,4vw,48px)">Bailiwick Ventures supports companies throughout their development while preserving clear distinctions between investment, personal advisory, venture creation, and product engineering.</p>
+    <h2 style="max-width:26ch">One parent company. Three operating divisions. Clear boundaries.</h2>
+    <p class="body" style="margin-top:20px;margin-bottom:clamp(32px,4vw,48px)">Bailiwick Ventures supports companies throughout their development while preserving clear distinctions between investment, enterprise advisory, venture creation, and product engineering.</p>
     <div style="border:1px solid var(--line);border-radius:3px;background:var(--warm);padding:clamp(20px,3vw,40px)">
       {ORG_SVG}
     </div>
@@ -323,15 +308,15 @@ def about(portrait):
     <div class="grid g3" style="margin-top:clamp(20px,2.4vw,28px)">
       <div>
         <h4 style="margin-bottom:10px">MichaelAtkinson.me</h4>
-        <p class="small">Michael's personal authority platform — writing, speaking, and advisory, distinct from the company. <a class="tlink" href="https://michaelatkinson.me" target="_blank" rel="noopener">michaelatkinson.me ↗</a></p>
+        <p class="small">Michael’s personal authority platform for writing, speaking and executive thought leadership. <a class="tlink" href="https://michaelatkinson.me" target="_blank" rel="noopener">michaelatkinson.me ↗</a></p>
       </div>
       <div>
         <h4 style="margin-bottom:10px">FohBoh.ai</h4>
         <p class="small">The Studio-born portfolio asset commercializing certified intelligence for the restaurant industry. <a class="tlink" href="https://fohboh.ai" target="_blank" rel="noopener">fohboh.ai ↗</a></p>
       </div>
       <div>
-        <h4 style="margin-bottom:10px">Atkinson Advisory</h4>
-        <p class="small">Professional services delivered by Michael personally to private equity, ResTech, finance and CPG clients. <a class="tlink" href="advisory.html">Advisory</a></p>
+        <h4 style="margin-bottom:10px">Bailiwick Ventures Advisory</h4>
+        <p class="small">The advisory division: governed enterprise AI transformation for restaurant and hospitality enterprises, executives and private equity. <a class="tlink" href="advisory.html">Advisory</a></p>
       </div>
     </div>
   </div>
@@ -431,9 +416,9 @@ def about(portrait):
 <section class="bord">
   <div class="shell">
     <p class="eyebrow">The team</p>
-    <h2 style="max-width:26ch">The team is the two divisions.</h2>
-    <p class="lede" style="margin-top:20px">Bailiwick Ventures carries no operating headcount, and that is a structural choice rather than a stage of growth. Capability lives inside Bailiwick Venture Studio and BailiwickVibe, and is assembled around whichever venture needs it.</p>
-    <p class="body" style="max-width:64ch;margin-bottom:clamp(30px,3.6vw,44px)">There is no bench to feed between engagements and no head office of generalists to carry. A venture gets people who have already shipped certified infrastructure in this industry, not a team hired for the occasion. <b>Advisory engagements are led by Michael personally</b> &mdash; not scoped by a partner and handed to an associate.</p>
+    <h2 style="max-width:26ch">The team works across three divisions.</h2>
+    <p class="lede" style="margin-top:20px">Bailiwick Ventures carries no operating headcount, and that is a structural choice rather than a stage of growth. Capability is assembled around the scope: Advisory for executive transformation, the Studio for venture architecture, and BailiwickVibe for production engineering.</p>
+    <p class="body" style="max-width:64ch;margin-bottom:clamp(30px,3.6vw,44px)">There is no bench to feed between engagements and no head office of generalists to carry. A venture gets people who have already shipped certified infrastructure in this industry, not a team hired for the occasion. <b>Advisory combines Michael’s executive judgment with a repeatable, AI-assisted delivery methodology.</b></p>
     <div class="grid g4">
       <div><h4 style="margin-bottom:10px">Build</h4><p class="body" style="font-size:14.4px">Engineers, AI agent developers, systems architects, and QA managers.</p></div>
       <div><h4 style="margin-bottom:10px">Intelligence</h4><p class="body" style="font-size:14.4px">Data and analytics specialists.</p></div>
@@ -467,114 +452,143 @@ def about(portrait):
 
 
 def advisory():
-    return f"""
-<div class="hero">
-  <div class="shell hero-in" style="padding-bottom:clamp(36px,4vw,60px)">
-    <p class="eyebrow">Strategic advisory</p>
-    <h1>Strategic counsel for complex businesses and consequential decisions.</h1>
-    <p class="lede">Michael L. Atkinson advises executives, founders, investors, and private equity firms when the problem crosses traditional functional boundaries. His work combines operating experience, finance, investment banking, technology, venture architecture, and commercialization.</p>
-    <div class="btns">
-      <a class="btn btn-p" href="contact.html">Discuss an Engagement <span class="arrow">→</span></a>
-      <a class="btn btn-s" href="applied-ai.html">Applied AI &amp; Agent Engineering <span class="arrow">→</span></a>
-    </div>
-  </div>
-</div>
+    return """
+<style>
+.adv-hero{position:relative;isolation:isolate;background:#0c2138;color:#fff;overflow:hidden;min-height:560px;border:0}
+.adv-hero-media{position:absolute;inset:0;z-index:-2;margin:0}
+.adv-hero-media img{width:100%;height:100%;object-fit:cover;object-position:65% 47%}
+.adv-hero-media figcaption{position:absolute;bottom:13px;right:22px;color:#fff;font-size:10px;letter-spacing:.08em;text-shadow:0 1px 3px #000}
+.adv-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(9,24,39,.95) 0%,rgba(9,24,39,.91) 25%,rgba(9,24,39,.70) 40%,rgba(9,24,39,.28) 58%,rgba(9,24,39,0) 77%);pointer-events:none}
+.adv-hero .hero-in{padding-top:clamp(60px,7.3vw,108px);padding-bottom:clamp(58px,6vw,95px)}
+.adv-hero .adv-copy{max-width:550px}
+.adv-hero .eyebrow{color:#f2c2a4;font-size:12px;margin-bottom:12px;letter-spacing:.17em}
+.adv-specialty{color:#e9edf0;font-size:clamp(15px,1.2vw,18px);font-weight:500;margin-bottom:19px;line-height:1.4}
+.adv-hero h1{color:#fffdf9;font-size:clamp(46px,5.3vw,76px);max-width:13ch;line-height:1.02;font-weight:400}
+.adv-hero .lede{color:#f2f4f6;font-size:clamp(16px,1.36vw,19px);line-height:1.55;max-width:46ch;margin:23px 0 14px}
+.adv-hero .hero-proof{font-size:14px;color:#dce4ec;line-height:1.52;max-width:44ch;margin-bottom:0}
+.adv-hero .btns{margin-top:26px;gap:12px}
+.adv-hero .btn-ghost{color:#fff;background:transparent;border:1px solid #dbe3ec}
+.adv-hero .btn-ghost:hover{background:rgba(255,255,255,.13)}
+.adv-hero .btn-light{background:#fffdf9;color:#12304f;border-color:#fffdf9}
+.adv-hero .btn-light:hover{background:#e9e0d1;color:#12304f}
+.adv-hero .btn:focus-visible{outline-color:#fff}
+.adv-principle{max-width:830px;margin:34px auto 0;background:#0c2138;padding:clamp(24px,3vw,38px);border-left:4px solid var(--signal);color:#fffdf9}
+.adv-principle p{margin:0;color:#fffdf9;font-size:clamp(17px,1.8vw,24px);line-height:1.4;font-family:var(--serif)}
+.adv-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(26px,3vw,44px)}
+.adv-step{background:var(--warm);padding:clamp(18px,2vw,29px);min-width:0}
+.adv-step .number{display:block;color:var(--signal);font-weight:600;font-size:13px;letter-spacing:.15em;margin-bottom:16px}
+.adv-step h3{font-size:clamp(19px,1.8vw,23px);margin-bottom:12px}
+.adv-step p{margin:0;line-height:1.55;font-size:14.5px;color:var(--body)}
+.adv-services .card{border-top:3px solid var(--navy);padding:clamp(23px,3vw,36px)}
+.adv-services .card .kicker{color:var(--steel)}
+.adv-services .card p{font-size:15.5px;line-height:1.65;margin:0}
+@media(max-width:1050px){.adv-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.adv-hero{min-height:0}.adv-hero:after{display:none}.adv-hero-media{position:relative;inset:auto;z-index:0;aspect-ratio:16/9;max-height:310px}.adv-hero-media img{object-position:73% center}.adv-hero .hero-in{padding-top:34px;padding-bottom:38px}.adv-hero h1{font-size:clamp(43px,10vw,57px)}.adv-hero .adv-copy{max-width:600px}.adv-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.adv-hero-media figcaption{right:10px;bottom:7px}.adv-hero .btns{align-items:stretch;flex-direction:column}.adv-hero .btn{white-space:normal;line-height:1.35}}
+@media(max-width:460px){.adv-steps{grid-template-columns:1fr}}
+</style>
 
-<section class="on-warm">
-  <div class="shell">
-    <p class="eyebrow">Who engages Michael</p>
-    <h2 style="max-width:24ch;margin-bottom:clamp(28px,3.5vw,44px)">Four kinds of client, one kind of problem.</h2>
-    <div class="grid g4">
-      <div class="card">
-        <div class="kicker">01</div>
-        <h3>Private Equity</h3>
-        <p>Portfolio-company architecture, technology strategy, commercial repositioning, venture assessment, operating-model review, and value-creation planning.</p>
-      </div>
-      <div class="card">
-        <div class="kicker">02</div>
-        <h3>Founders &amp; Technology Companies</h3>
-        <p>Product-market architecture, positioning, business models, capital formation, go-to-market, and executive decision support.</p>
-      </div>
-      <div class="card">
-        <div class="kicker">03</div>
-        <h3>Restaurant &amp; ResTech</h3>
-        <p>Operational technology, platform strategy, AI infrastructure, enterprise architecture, and industry transformation.</p>
-      </div>
-      <div class="card">
-        <div class="kicker">04</div>
-        <h3>CPG, Finance &amp; Adjacent</h3>
-        <p>Technology-enabled business models, operating systems, venture strategy, commercialization, and capital.</p>
+<section class="hero adv-hero" aria-labelledby="adv-heading">
+  <figure class="adv-hero-media">
+    <img src="assets/advisory-hero.webp" width="1672" height="941" alt="Illustrative scene of business and restaurant professionals reviewing information together in a restaurant workspace" fetchpriority="high" decoding="async">
+  </figure>
+  <div class="shell hero-in">
+    <div class="adv-copy">
+      <p class="eyebrow">BAILIWICK VENTURES | ADVISORY</p>
+      <p class="adv-specialty">Governed Enterprise AI Transformation</p>
+      <h1 id="adv-heading">Make AI an operating advantage.</h1>
+      <p class="lede">We help CEOs, CFOs and boards turn artificial intelligence into measurable financial and operational performance, with the governance, accountability and trusted intelligence needed to scale it responsibly.</p>
+      <p class="hero-proof">Built on decades of experience in restaurant operations, corporate finance, technology and enterprise architecture.</p>
+      <div class="btns">
+        <a class="btn btn-light" href="#services">Explore our advisory services <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="contact.html?service=advisory#form">Discuss your AI strategy <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="bord">
+<section class="bord on-warm" aria-labelledby="adv-business">
   <div class="shell split">
     <div>
-      <p class="eyebrow">Areas of counsel</p>
-      <h2>Judgment, not methodology.</h2>
-      <p class="body" style="margin-top:20px">Clients engage Michael for his cross-disciplinary perspective — not for a generic consulting framework applied to an unfamiliar business.</p>
+      <p class="eyebrow">The mandate</p>
+      <h2 id="adv-business">AI transformation is a business decision.</h2>
     </div>
     <div>
-      <div class="grid g2" style="gap:0 34px">
-        <ul class="ticks">
-          <li>CEO and founder strategy</li>
-          <li>Board and investor advisory</li>
-          <li>Enterprise venture architecture</li>
-          <li>AI governance and enterprise trust</li>
-          <li>Product and platform strategy</li>
-          <li>Commercialization and market positioning</li>
-        </ul>
-        <ul class="ticks">
-          <li>Capital formation and transaction strategy</li>
-          <li>Business-model and operating-model design</li>
-          <li>Restaurant and hospitality technology</li>
-          <li>Finance and consumer packaged goods strategy</li>
-          <li>Venture assessment and reconstruction</li>
-        </ul>
-      </div>
+      <p class="lede">The technology is advancing faster than most enterprises can adapt. Yet deploying another AI tool will not fix fragmented systems, unreliable data, inefficient workflows or unclear accountability.</p>
+      <p class="body">The question is not how much AI your company can adopt. It is where AI can materially improve the economics of the business, what must be true before it acts, and how leadership can prove the results.</p>
+      <p class="body" style="margin-bottom:0">Bailiwick Ventures Advisory brings operating experience, financial discipline and a systems-level perspective to that challenge. We help leadership teams move from experimentation to a coordinated, governed transformation.</p>
     </div>
   </div>
 </section>
 
-<section class="on-ink">
+<section class="bord" aria-labelledby="adv-method">
   <div class="shell">
-    <p class="eyebrow">Ideal engagements</p>
-    <h2 style="max-width:22ch;margin-bottom:clamp(26px,3vw,40px)">When the call is worth making.</h2>
-    <div class="grid g3">
-      <div><p class="body">A founder has a strong idea but an incomplete venture.</p></div>
-      <div><p class="body">A company has built capable technology but lacks a compelling commercial architecture.</p></div>
-      <div><p class="body">A private equity firm is evaluating or transforming a portfolio company.</p></div>
-      <div><p class="body">An enterprise is deciding how AI should fit into its operating model.</p></div>
-      <div><p class="body">A leadership team needs an independent systems-level assessment.</p></div>
-      <div><p class="body">A company is preparing for financing, strategic partnership, or a transaction.</p></div>
+    <p class="eyebrow">A methodology built for the real enterprise</p>
+    <h2 id="adv-method">The Intelligent Restaurant Enterprise™</h2>
+    <p class="lede" style="margin-top:20px">We begin with multi-unit restaurants and hospitality, connecting five essential disciplines to guide investment and execution.</p>
+    <div class="adv-steps">
+      <div class="adv-step"><span class="number">01</span><h3>Economics</h3><p>Identify opportunities for revenue growth, margin improvement and productivity.</p></div>
+      <div class="adv-step"><span class="number">02</span><h3>Readiness</h3><p>Assess the data, technology, processes and people that determine whether AI can succeed.</p></div>
+      <div class="adv-step"><span class="number">03</span><h3>Governance</h3><p>Establish trusted metrics, decision rights and controls before AI is given authority.</p></div>
+      <div class="adv-step"><span class="number">04</span><h3>Execution</h3><p>Prioritize initiatives, assign ownership and create a practical implementation roadmap.</p></div>
+      <div class="adv-step"><span class="number">05</span><h3>Measurement</h3><p>Evaluate performance against a defined baseline and scale what works.</p></div>
     </div>
-    <hr class="rule" style="margin:clamp(34px,4vw,52px) 0 26px">
-    <p class="small" style="color:#8FA1B1;max-width:74ch">Advisory engagements are undertaken through Bailiwick Ventures, Inc. For full venture development, product creation, or multidisciplinary execution, engagements may be undertaken through <a href="studio.html" style="color:var(--warm)">Bailiwick Venture Studio</a>. For production engineering and post-MVP commercialization, work may be undertaken through <a href="vibe.html" style="color:var(--warm)">BailiwickVibe</a>.</p>
+    <div class="adv-principle"><p>The goal is a business that becomes more intelligent without becoming less accountable.</p></div>
   </div>
 </section>
 
-<section class="bord on-warm">
+<section class="bord on-warm adv-services" id="services" aria-labelledby="adv-service-title">
+  <div class="shell">
+    <p class="eyebrow">How we help</p>
+    <h2 id="adv-service-title">Clear decisions. Defined engagements.</h2>
+    <p class="lede" style="margin-top:20px">Start with the business problem, not a technology stack. Leave with a ranked view of where to invest, what evidence would justify a pilot and who should own the decision.</p>
+    <div class="grid g2" style="margin-top:clamp(26px,3vw,38px)">
+      <div class="card"><div class="kicker">01 &middot; Assess</div><h3>Enterprise AI Readiness Assessment</h3><p>A focused evaluation of your current environment, financial opportunities, governance gaps and immediate priorities.</p></div>
+      <div class="card"><div class="kicker">02 &middot; Architect</div><h3>Governed AI Transformation Blueprint</h3><p>A board-ready investment strategy, target architecture, prioritized use cases and actionable roadmap.</p></div>
+      <div class="card"><div class="kicker">03 &middot; Lead</div><h3>Fractional Chief AI Officer</h3><p>Experienced executive leadership for organizations navigating AI transformation without immediately building a full-time AI leadership function. Engagements are selective and scoped to the mandate.</p></div>
+      <div class="card"><div class="kicker">04 &middot; Scale</div><h3>Private Equity &amp; Portfolio Advisory</h3><p>Identify AI-driven value-creation opportunities across operating companies, grounded in their economics and readiness to execute.</p></div>
+    </div>
+    <div class="btns"><a class="btn btn-p" href="contact.html?service=advisory#form">Request an AI Readiness Assessment <span class="arrow" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<section class="on-ink bord" aria-labelledby="adv-experience">
   <div class="shell split">
     <div>
-      <p class="eyebrow">A defined service line</p>
-      <h2>Applied AI &amp; Agent Engineering.</h2>
+      <p class="eyebrow">The experience behind the methodology</p>
+      <h2 id="adv-experience">Executive judgment. A repeatable method.</h2>
     </div>
     <div>
-      <p class="lede" style="margin-bottom:22px">Some advisory engagements do not end with a recommendation. The client wants the thing built &mdash; task-specific AI agents, scoped and architected and engineered to their requirements, running in their stack under their ownership.</p>
-      <p class="body">We deliver those through Bailiwick Venture Studio and BailiwickVibe, in the industries we actually know: food, beverage, restaurants, CPG and fintech. It is client work, not a venture and not a division &mdash; and the output belongs to you.</p>
-      <a class="tlink" href="applied-ai.html">How these engagements run <span class="arrow">&rarr;</span></a>
+      <p class="lede">Michael L. Atkinson, founder of Bailiwick Ventures and author of <i>The Certified Enterprise</i>, brings more than four decades of restaurant industry experience as an operator, CFO, technology entrepreneur and venture architect.</p>
+      <p class="body">He developed this practice to combine executive judgment with a repeatable, AI-assisted delivery methodology. Our objective is to equip organizations with capabilities they can sustain, not make them permanently dependent on an outside consultant.</p>
+      <p class="body">We evaluate the merits of the opportunity and the client&rsquo;s existing systems first. Where a separately scoped technology implementation is appropriate, we explain the options and disclose any relevant interests.</p>
+      <a class="tlink" href="about.html">About Michael and Bailiwick <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
-<section class="bord on-warm tight">
-  <div class="shell" style="text-align:center">
-    <h2 style="max-width:20ch;margin:0 auto">Describe the situation. We will tell you whether we can help.</h2>
-    <div class="btns" style="justify-content:center">
-      <a class="btn btn-p" href="contact.html">Start a Conversation <span class="arrow">→</span></a>
+<section class="bord on-warm" aria-labelledby="adv-platform">
+  <div class="shell">
+    <p class="eyebrow">Where strategy meets execution</p>
+    <h2 id="adv-platform" style="max-width:27ch">Three disciplines. Distinct engagements.</h2>
+    <p class="body" style="margin-top:20px">Bailiwick connects advisory, venture architecture and production engineering without conflating them. Advisory is an executive service; a client implementation is a separately scoped engagement; an owned venture is an investment.</p>
+    <div class="grid g3" style="margin-top:clamp(26px,3vw,38px)">
+      <div class="card k-adv"><div class="swatch"></div><div class="kicker">Advisory</div><h3>Decide what matters.</h3><p>Governed AI transformation, readiness, executive leadership and measurable value.</p><a class="tlink" href="#services">Advisory services <span class="arrow">→</span></a></div>
+      <div class="card k-studio"><div class="swatch"></div><div class="kicker">Venture Studio</div><h3>Architect the opportunity.</h3><p>Design and validate a venture with coherent economics, operating architecture and proof.</p><a class="tlink" href="studio.html">Explore the Studio <span class="arrow">→</span></a></div>
+      <div class="card k-vibe"><div class="swatch"></div><div class="kicker">BailiwickVibe</div><h3>Engineer for production.</h3><p>Turn a defined scope and validated prototype into a product that can be operated.</p><a class="tlink" href="vibe.html">Explore BailiwickVibe <span class="arrow">→</span></a></div>
     </div>
+    <p class="small" style="margin:24px 0 0">For separately scoped task-specific AI engineering, see <a class="tlink" href="applied-ai.html">Applied AI &amp; Agent Engineering</a>. See the <a class="tlink" href="portfolio.html">venture portfolio</a> separately.</p>
+  </div>
+</section>
+
+<section class="on-ink" aria-labelledby="adv-cta">
+  <div class="shell talk">
+    <div>
+      <p class="eyebrow">Start with a consequential decision</p>
+      <h2 id="adv-cta">Where could AI make the greatest financial or operational difference in your business?</h2>
+      <p class="lede" style="margin-top:20px">Let&rsquo;s determine what is worth doing, what needs to be proven and how to move forward.</p>
+      <p class="small">Begin with a written advisory inquiry. No payment or sensitive records are needed to contact us.</p>
+    </div>
+    <div><a class="btn btn-light" href="contact.html?service=advisory#form">Request an AI Readiness Assessment <span class="arrow" aria-hidden="true">→</span></a></div>
   </div>
 </section>
 """

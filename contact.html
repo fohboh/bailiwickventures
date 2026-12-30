@@ -129,7 +129,7 @@ p{margin:0 0 18px}
 .burger span{display:block;width:17px;height:1.5px;background:var(--navy);position:relative}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:17px;height:1.5px;background:var(--navy)}
 .burger span::before{top:-5.5px}.burger span::after{top:5.5px}
-@media (max-width:760px){
+@media (max-width:860px){
   .menu,.nav-cta{display:none}
   .burger{display:flex}
   .nav-in{height:66px}
@@ -610,10 +610,10 @@ section.hero{padding:0}
       <svg class="mark" width="32" height="32" viewBox="0 0 64 64" role="img" aria-label="Bailiwick Ventures"><g stroke="#12304F" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M10 52 L30 38 M30 38 L52 14 M30 38 L50 50"/></g><circle cx="10" cy="52" r="7.0" fill="#12304F"/><circle cx="30" cy="38" r="7.0" fill="#12304F"/><circle cx="52" cy="14" r="9.0" fill="#E2551F"/><circle cx="50" cy="50" r="5.5" fill="#12304F"/></svg>
       <span><span class="bn">Bailiwick&nbsp;Ventures</span><span class="bs">Architecture · Execution · Capital</span></span>
     </a>
-    <nav aria-label="Primary"><ul class="menu"><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="investing.html">Investing</a></li><li><a class="nav-cta on" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+    <nav aria-label="Primary"><ul class="menu"><li><a href="about.html">About</a></li><li><a href="advisory.html">Advisory</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="investing.html">Investing</a></li><li><a class="nav-cta on" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
   </div>
-  <nav class="mobile" id="mnav" aria-label="Mobile"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="investing.html">Investing</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <nav class="mobile" id="mnav" aria-label="Mobile"><a href="about.html">About</a><a href="advisory.html">Advisory</a><a href="portfolio.html">Portfolio</a><a href="investing.html">Investing</a><a href="contact.html" aria-current="page">Contact</a></nav>
 </header>
 <main id="main">
 
@@ -635,10 +635,14 @@ section.hero{padding:0}
       <p class="eyebrow">Before you write</p>
       <h2 style="font-size:clamp(21px,2.2vw,26px)">A few notes.</h2>
       <p class="small" style="margin-top:18px">Every inquiry is read by Michael. The more precisely you can describe the situation, the more useful the first conversation will be.</p>
-      <p class="small">Writing to us costs nothing and commits you to nothing. Engaging us is priced, published, and starts the same way for everyone.</p>
+      <p class="small">Writing to us costs nothing and commits you to nothing. The next step depends on the nature of your inquiry.</p>
+      <hr class="rule" style="margin:26px 0">
+      <p class="eyebrow" style="margin-bottom:10px">Enterprise AI Advisory</p>
+      <p class="small">For an AI readiness assessment, transformation blueprint or fractional Chief AI Officer mandate, select Strategic Advisory. Tell us what your leadership team needs to decide and who owns that decision. An inquiry is not a booking or payment.</p>
+      <a class="tlink" href="advisory.html">Explore advisory services <span class="arrow">→</span></a>
       <hr class="rule" style="margin:26px 0">
       <p class="eyebrow" style="margin-bottom:10px">Building something?</p>
-      <p class="small">Advisory, Studio and BailiwickVibe are professional services and are not sold through a free consultation. The three plans are pre-priced and published, and every one of them begins with the paid Triage.</p>
+      <p class="small">Studio and BailiwickVibe build engagements are pre-priced, published plans, and every one begins with the paid Triage. This is separate from enterprise AI advisory.</p>
       <a class="tlink" href="plans.html">See plans &amp; pricing <span class="arrow">→</span></a>
       <hr class="rule" style="margin:26px 0">
       <p class="eyebrow" style="margin-bottom:10px">Investors and partners</p>
@@ -672,7 +676,7 @@ section.hero{padding:0}
           <label for="nature">Nature of inquiry</label>
           <select id="nature" name="nature">
             <option value="">Select one</option>
-            <option>Strategic Advisory</option>
+            <option value="Strategic Advisory">Strategic Advisory</option>
             <option>Investment / Partnership</option>
             <option>Plans &amp; Pricing — book the Triage</option>
             <option>Bailiwick Venture Studio</option>
@@ -706,14 +710,28 @@ section.hero{padding:0}
           <textarea id="useful" name="useful" style="min-height:96px"></textarea>
         </div>
 
-        <div class="field">
+        <div class="field" id="inquiry-doc-field">
           <label for="doc">Supporting document or deck <span style="color:#9AA5AF;font-weight:400;text-transform:none;letter-spacing:0">— optional</span></label>
           <input id="doc" name="doc" type="file">
         </div>
 
+        <p class="fine" id="inquiry-safety">Please do not include confidential financial records, credentials, or customer information in an initial inquiry. We can agree a secure way to share information if needed.</p>
         <button class="btn btn-p" type="submit" style="font-family:var(--sans);cursor:pointer">Send Inquiry <span class="arrow">→</span></button>
         <p class="fine" style="margin-top:16px">Submissions are delivered to michael@bailiwickventures.com. The first submission after launch triggers a one-time confirmation email from the form handler — click the link in it once and the form is live.</p>
       </form>
+      <script>
+      (function(){
+        var nature=document.getElementById('nature'), doc=document.getElementById('doc'), field=document.getElementById('inquiry-doc-field'), situation=document.getElementById('situation');
+        if(!nature||!doc||!field||!situation) return;
+        if(new URLSearchParams(window.location.search).get('service')==='advisory') nature.value='Strategic Advisory';
+        function update(){
+          var advisory=nature.value==='Strategic Advisory';
+          field.hidden=advisory; doc.disabled=advisory;
+          situation.placeholder=advisory?'What decision does your team need to make, and who is accountable for it?':'';
+        }
+        nature.addEventListener('change',update); update();
+      })();
+      </script>
     </div>
   </div>
 </section>
