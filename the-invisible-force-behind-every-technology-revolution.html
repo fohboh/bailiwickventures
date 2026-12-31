@@ -565,6 +565,12 @@ details.reveal .rbody{padding:clamp(22px,2.6vw,32px)}
   </div>
   <nav class="mobile" id="mnav" aria-label="Mobile"><a href="about.html">About</a><a href="advisory.html">Advisory</a><a href="portfolio.html">Portfolio</a><a href="investing.html">Investing</a><a href="contact.html">Contact</a></nav>
 </header>
+<script>
+var bg=document.querySelector('.burger'), mo=document.querySelector('.mobile');
+if(bg){bg.addEventListener('click',function(){
+  var o=mo.classList.toggle('open'); bg.setAttribute('aria-expanded',o?'true':'false');
+});}
+</script>
 <main id="main">
 
 <div class="hero">
@@ -721,11 +727,5 @@ details.reveal .rbody{padding:clamp(22px,2.6vw,32px)}
     </div>
   </div>
 </footer>
-<script>
-var bg=document.querySelector('.burger'), mo=document.querySelector('.mobile');
-if(bg){bg.addEventListener('click',function(){
-  var o=mo.classList.toggle('open'); bg.setAttribute('aria-expanded',o?'true':'false');
-});}
-</script>
 </body>
 </html>
